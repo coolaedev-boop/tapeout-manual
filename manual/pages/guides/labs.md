@@ -1,0 +1,49 @@
+# Labs and examples
+
+Open **Projects** and choose **Examples**, **Labs** or **Computers**. Each opens as a copy, so you cannot break the original.
+
+## Examples
+
+| Board | Learn |
+| --- | --- |
+| Half adder, Full adder | How a sum and a carry are made |
+| 4-bit adder | Chaining small chips |
+| 4-bit ALU | Choosing between operations |
+| 2-bit counter | Clocks and feedback |
+
+## Silicon labs
+
+These need a [chip spec](tapeout.md), and each one has it set already.
+
+| Lab | Question it answers |
+| --- | --- |
+| **Overclocking** | What happens when the clock is too fast? |
+| **Pipelining** | How do registers make the same circuit faster? |
+| **DRAM bursts** | Why is reading in a row faster than jumping around? |
+| **Clock gating** | How does an idle circuit save power? |
+| **Framebuffer** | How does a picture get to a screen? |
+| **Clock crossing** | What goes wrong between two clocks? |
+| **Async FIFO** | How do you pass data between them safely? |
+
+## Graphics and AI
+
+| Lab | Question it answers |
+| --- | --- |
+| **Vertex raster** | How does a point in space become a pixel? |
+| **Pipelined raster** | How does it keep up with a fast clock? |
+| **Texture cache** | How much does a small memory nearby help? |
+| **Pattern classifier** | How can a circuit recognize a shape? |
+| **Pixel-4 GPU** | How do four pixels work side by side? |
+| **MAC-4** | How does a grid of multipliers handle a matrix? |
+
+## Make It Fast
+
+A chain that is too slow for its clock. Fix it, then **Grade** it.
+
+## Engineering challenges
+
+Six larger exercises. You improve a design, explain what was holding it back, and then the same idea is tested on a new problem.
+
+## Games and tools to explore
+
+**Catch the Star** is a game on two cores. **Shape AI** guesses what you draw. **APOGEE** and **Relay32** in the examples folder are the largest: a complete console game, and a RISC-V computer that starts Linux.

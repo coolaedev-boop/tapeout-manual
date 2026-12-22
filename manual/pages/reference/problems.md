@@ -1,0 +1,42 @@
+# When something goes wrong
+
+## On the board
+
+| You see | Why | Do this |
+| --- | --- | --- |
+| A lamp is hatched | Its signal is X | Select it and choose **Why X?** |
+| A lamp is a dashed ring | Nothing is driving it | Look for a missing strip, or a TRI that is off |
+| **Bus clash** | Two outputs disagree on one wire | Turn on only one TRI at a time |
+| **Short** | A transistor board joins supply to ground | Follow the red path |
+| Tape will not connect | The widths are different | Use a [bus adapter](../parts/library.md#bus-adapter), Split or Merge |
+| The clock keys are grey | Nothing on this board uses a clock | Nothing is wrong |
+| A button is grey | It does not apply right now | Hold the pointer over it to see why |
+| Editing is blocked | You are in the past, in Debug, or in a read-only part | Choose **Live**, or press <kbd>Esc</kbd> |
+
+## In a level
+
+| You see | Do this |
+| --- | --- |
+| A part is missing from the tray | The level wants you to build it |
+| Verify fails but it looks right | Check the pin names against the Lesson panel |
+| A later level uses the wrong chip | It uses yours. Choose **Use standard library** |
+
+## Speed
+
+| You see | Do this |
+| --- | --- |
+| The board runs slower than the number you set | That number is a target. Close **Signals** recordings you do not need, or set **Max** |
+| The window feels slow on a huge board | Zoom in, and turn off **Values** and **Pulses** in Board look |
+
+## The window
+
+| You see | Do this |
+| --- | --- |
+| A panel has vanished | Click **＋** in the panel bar |
+| Everything has vanished except the board | Press <kbd>Tab</kbd> |
+| The layout is a mess | Open the layout menu and choose **Put it back** |
+| Text is too small | **Options → Display → Interface size** |
+
+## Still stuck
+
+Write down what you did last, what you expected and what happened. For a wrong signal, add the tick and the path at the top of the window. Tapeout never sends anything by itself.

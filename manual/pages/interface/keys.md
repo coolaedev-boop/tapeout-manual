@@ -1,0 +1,83 @@
+# Keys
+
+On a Mac, <kbd>Cmd</kbd> works wherever this page says <kbd>Ctrl</kbd>.
+
+## Tools
+
+| Key | Does |
+| --- | --- |
+| <kbd>V</kbd> | Select |
+| <kbd>W</kbd> | Lay tape |
+| <kbd>P</kbd> | Probe |
+| <kbd>X</kbd> | Cut |
+| <kbd>Delete</kbd> or <kbd>Backspace</kbd> | Remove what is selected |
+| <kbd>Esc</kbd> | Close or cancel one thing |
+
+## Placing parts
+
+| Key | Does |
+| --- | --- |
+| <kbd>/</kbd> or <kbd>Ctrl</kbd> <kbd>K</kbd> | Quick place. Type a name and press <kbd>Enter</kbd> |
+| <kbd>1</kbd> to <kbd>9</kbd> | Quick bar: Switch, LED, NOT, AND, OR, XOR, MUX, DFF, Net tunnel. Hover a tile and press a number to change it |
+| <kbd>Ctrl</kbd> <kbd>Space</kbd> | Show or hide Parts |
+
+## Editing
+
+| Key | Does |
+| --- | --- |
+| <kbd>Ctrl</kbd> <kbd>Z</kbd> | Undo |
+| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>Z</kbd> or <kbd>Ctrl</kbd> <kbd>Y</kbd> | Redo |
+| <kbd>Ctrl</kbd> <kbd>C</kbd>, <kbd>Ctrl</kbd> <kbd>V</kbd> | Copy, paste |
+| <kbd>Ctrl</kbd> <kbd>D</kbd> | Duplicate, with the wires inside |
+| <kbd>Ctrl</kbd> <kbd>E</kbd> | Make a chip from the selection |
+| <kbd>Ctrl</kbd> <kbd>S</kbd>, <kbd>Ctrl</kbd> <kbd>O</kbd> | Save, load |
+
+## Running
+
+| Key | Does |
+| --- | --- |
+| <kbd>Space</kbd> | Play or pause the clock |
+| <kbd>.</kbd> | One tick |
+| <kbd>Enter</kbd> | Verify, in a level |
+| <kbd>H</kbd> | Hint, in a level |
+
+## Looking around
+
+| Key | Does |
+| --- | --- |
+| <kbd>F</kbd> | Fit the whole board |
+| <kbd>M</kbd> | Map |
+| <kbd>Tab</kbd> | Just the board |
+| <kbd>?</kbd> | This manual, beside the board |
+| <kbd>Alt</kbd>, held | Show a letter on every button |
+| <kbd>Ctrl</kbd> <kbd>F1</kbd> | Small bars or full bars |
+
+## Going places
+
+| Key | Opens |
+| --- | --- |
+| <kbd>F2</kbd> | The campaign |
+| <kbd>F3</kbd> | Debug |
+| <kbd>F4</kbd> | Code, on a board with memory |
+| <kbd>Shift</kbd> <kbd>F4</kbd> | Memory |
+| <kbd>F5</kbd> | Transistors inside the selected gate |
+| <kbd>F6</kbd> | The stats line |
+| <kbd>F11</kbd> | Full screen |
+
+## In the Code editor
+
+| Key | Does |
+| --- | --- |
+| <kbd>Ctrl</kbd> <kbd>Enter</kbd> | Build and restart the machine |
+| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>Enter</kbd> | Load changes and keep it running |
+| <kbd>F5</kbd> | Run or pause |
+| <kbd>F9</kbd> | Set a breakpoint |
+| <kbd>Shift</kbd> <kbd>F9</kbd> | Breakpoint with a condition |
+| <kbd>F10</kbd>, <kbd>F11</kbd>, <kbd>Shift</kbd> <kbd>F11</kbd> | Step over, into, out |
+| <kbd>Shift</kbd> <kbd>F10</kbd> | Step back |
+| <kbd>Ctrl</kbd> <kbd>F10</kbd> | Run to the cursor |
+| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>W</kbd> | Light up the wires this line uses |
+| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>D</kbd> | Move Code to its own window, or back |
+| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>P</kbd> | Every command |
+
+While you type in the editor, board shortcuts are off.

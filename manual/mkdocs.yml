@@ -1,0 +1,67 @@
+site_name: Tapeout manual
+site_description: How to build, test and make circuits in Tapeout.
+docs_dir: pages
+site_dir: ../assets/manual
+use_directory_urls: false
+strict: true
+hooks: [hooks.py]
+plugins: []
+theme:
+  name: null
+  custom_dir: theme
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - admonition
+  - toc:
+      permalink: false
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+nav:
+  - Start here:
+      - Welcome: index.md
+      - Your first circuit: start/first-circuit.md
+      - From idea to chip: start/workflow.md
+      - The campaign: start/campaign.md
+  - The interface:
+      - Around the window: interface/window.md
+      - The toolbar: interface/toolbar.md
+      - Panels and layouts: interface/panels.md
+      - Run and rewind: interface/tape-deck.md
+      - Home, Projects, Options: interface/home.md
+      - Keys: interface/keys.md
+  - How circuits work:
+      - Signals: basics/signals.md
+      - Wires and buses: basics/wires.md
+      - Chips inside chips: basics/chips.md
+      - Clocks and memory: basics/clocks.md
+      - Down to transistors: basics/silicon.md
+  - Every part:
+      - Find a part: parts/index.md
+      - Switches and lamps: parts/io.md
+      - Gates: parts/gates.md
+      - Buses: parts/buses.md
+      - Memory: parts/memory.md
+      - Displays: parts/displays.md
+      - Devices: parts/devices.md
+      - Ready-made chips: parts/library.md
+      - Silicon parts: parts/silicon.md
+      - Assemble parts: parts/assemble.md
+  - Guides:
+      - Test a circuit: guides/testing.md
+      - Find a fault: guides/debugging.md
+      - Write programs: guides/code.md
+      - Build a computer: guides/computer.md
+      - Build big: guides/scale.md
+      - Make a real chip: guides/tapeout.md
+      - Breadboards and PCBs: guides/assemble.md
+      - Bluetooth and internet: guides/connect.md
+      - Examples and labs: guides/labs.md
+      - VCB and Verilog: guides/import.md
+  - Look it up:
+      - When something is wrong: reference/problems.md
+      - Words: reference/words.md
+      - Files and sharing: reference/files.md

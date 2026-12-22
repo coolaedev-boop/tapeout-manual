@@ -1,0 +1,43 @@
+// The working boards in the manual. Each one uses only parts that exist in the game.
+{
+const make = f => { const d = Tape.blank('Board'), m = d.mods.main; f({ d, m,
+  tape: (t, o, ...p) => { m.strips.push(...Tape.run(t, o.w || 1, ...p).map(s => ({ ...s, ...o }))); },
+  pad: (k, x, y, o) => m.pads.push(Tape.pad(k, x, y, { v: o?.on ? 1 : 0, ...o })),
+  lamp: (l, x, y) => m.pads.push(Tape.port(l, x, y, 'R', 'out')),
+  chip: (id, x, y, o) => { const c = { ...Tape.chip(id, x, y), ...o }; m.chips.push(c); return n => Tape.pin(d, c, n); },
+  // Put a chip down so that one pin sits at x, y.
+  seat: (id, pin, x, y, o) => { const c = Tape.chip(id, 0, 0), q = Tape.pin(d, c, pin); Object.assign(c, { x: x - q[0], y: y - q[1] }, o); m.chips.push(c); return n => Tape.pin(d, c, n); },
+  note: (t, x, y) => m.notes.push({ id: Tape.nid(), t, x, y }) }); return d; };
+const OUT = { and: 'mint', or: 'yellow', xor: 'pink', not: 'orange', buf: 'blue' };
+const gate = (t, neg, a = 1, b = 0) => () => make(({ tape, pad, lamp }) => {
+  const one = Tape.each(t), y = one ? 0 : 40; pad('switch', 0, 0, { l: one ? 'In' : 'A', on: !!a }); tape('signal', { c: 'blue' }, [0, 0], [150, 0]);
+  if (!one) { pad('switch', 0, 80, { l: 'B', on: !!b }); tape('signal', { c: 'violet' }, [0, 80], [150, 80]); }
+  tape(t, { neg }, [150, one ? -36 : -34], [150, one ? 40 : 114]); tape('signal', { c: OUT[t] }, [150, y], [270, y]); lamp(one ? 'Out' : 'Y', 270, y); });
+const clock = (k, n, x, y) => k.tape('clock', { n }, [x, y], [x + 90, y]);
+
+window.BOARDS = {
+  not: gate('not', 0, 0), buf: gate('buf'),
+  and: gate('and', 0, 1, 1), nand: gate('and', 1, 1, 1),
+  or: gate('or'), nor: gate('or', 1, 0, 0),
+  xor: gate('xor'), xnor: gate('xor', 1),
+  tri: () => make(({ tape, pad, lamp }) => { pad('switch', 0, 0, { l: 'In', on: true }); pad('switch', 70, 110, { l: 'EN', on: true }); tape('signal', { c: 'blue' }, [0, 0], [170, 0]); tape('tri', {}, [170, -36], [170, 40]); tape('signal', { c: 'orange' }, [70, 110], [170, 110], [170, 40]); tape('signal', { c: 'yellow' }, [170, 0], [290, 0]); lamp('Out', 290, 0); }),
+  mux: () => make(({ tape, pad, lamp, chip }) => { const p = chip('@mux:1', 150, 0), a = p('A'), b = p('B'), s = p('S'), y = p('Y'); pad('switch', 0, a[1] - 24, { l: 'A', on: true }); pad('switch', 0, b[1] + 16, { l: 'B' }); pad('switch', 90, s[1] + 60, { l: 'S' }); tape('signal', { c: 'blue' }, [0, a[1] - 24], [96, a[1] - 24], [96, a[1]], a); tape('signal', { c: 'violet' }, [0, b[1] + 16], [96, b[1] + 16], [96, b[1]], b); tape('signal', { c: 'orange' }, [90, s[1] + 60], [s[0], s[1] + 60], s); tape('signal', { c: 'mint' }, y, [y[0] + 90, y[1]]); lamp('Y', y[0] + 90, y[1]); }),
+  half: () => make(({ tape, pad, lamp }) => { pad('switch', 0, 0, { l: 'A', on: true }); pad('switch', 0, 80, { l: 'B' }); tape('signal', { c: 'blue' }, [0, 0], [240, 0]); tape('signal', { c: 'violet' }, [0, 80], [240, 80]); tape('signal', { c: 'blue' }, [150, 0], [150, 180], [240, 180]); tape('signal', { c: 'violet' }, [90, 80], [90, 260], [240, 260]); tape('xor', {}, [240, -34], [240, 114]); tape('and', {}, [240, 146], [240, 294]); tape('signal', { c: 'pink' }, [240, 40], [380, 40]); tape('signal', { c: 'mint' }, [240, 220], [380, 220]); lamp('Sum', 380, 40); lamp('Carry', 380, 220); }),
+  halfchip: () => make(({ tape, pad, lamp, chip }) => { const p = chip('half', 150, 0), a = p('A'), b = p('B'), s = p('S'), c = p('C'); pad('switch', 0, a[1] - 20, { l: 'A', on: true }); pad('switch', 0, b[1] + 20, { l: 'B', on: true }); tape('signal', { c: 'blue' }, [0, a[1] - 20], [90, a[1] - 20], [90, a[1]], a); tape('signal', { c: 'violet' }, [0, b[1] + 20], [90, b[1] + 20], [90, b[1]], b); tape('signal', { c: 'pink' }, s, [s[0] + 60, s[1]], [s[0] + 60, s[1] - 20], [s[0] + 120, s[1] - 20]); tape('signal', { c: 'mint' }, c, [c[0] + 60, c[1]], [c[0] + 60, c[1] + 20], [c[0] + 120, c[1] + 20]); lamp('S', s[0] + 120, s[1] - 20); lamp('C', c[0] + 120, c[1] + 20); }),
+  first: gate('and', 0, 1, 0),
+  bus: () => make(({ tape, pad, seat }) => { pad('dip', 0, 0, { w: 8, b: '01010010', l: 'Value' }); tape('bus', { w: 8, c: 'blue' }, [0, 0], [240, 0]); seat('@seg:8', 'D', 240, 0); }),
+  split: () => make(({ tape, pad, lamp, seat }) => { pad('dip', 0, 0, { w: 4, b: '1010', l: 'Value' }); tape('bus', { w: 4, c: 'blue' }, [0, 0], [150, 0]); const p = seat('@split:4', 'D', 150, 0), h = ['pink', 'yellow', 'mint', 'orange']; for (let i = 0; i < 4; i++) { const q = p(String(i)), y = (i - 1.5) * 62; tape('signal', { c: h[i] }, q, [q[0] + 40 + (i === 0 || i === 3 ? 0 : 30), q[1]], [q[0] + 40 + (i === 0 || i === 3 ? 0 : 30), y], [q[0] + 130, y]); lamp(String(i), q[0] + 130, y); } }),
+  wireless: () => make(({ tape, pad, lamp }) => { pad('switch', 0, 0, { l: 'A', on: true }); tape('signal', { c: 'blue' }, [0, 0], [90, 0]); tape('air', { ch: 1 }, [90, 0], [190, 0]); tape('air', { ch: 1 }, [330, 0], [430, 0]); tape('signal', { c: 'blue' }, [430, 0], [510, 0]); lamp('Y', 510, 0); }),
+  dff: () => make(k => { const { tape, pad, lamp } = k; pad('switch', 0, 0, { l: 'D', on: true }); tape('signal', { c: 'blue' }, [0, 0], [190, 0]); tape('reg', {}, [190, -36], [190, 40]); clock(k, 30, 40, 100); tape('signal', { c: 'white' }, [130, 100], [190, 100], [190, 40]); tape('signal', { c: 'mint' }, [190, 0], [310, 0]); lamp('Q', 310, 0); }),
+  bit: () => make(({ tape, pad, lamp, chip }) => { const p = chip('bit', 160, 0), a = p('Set'), b = p('Reset'), q = p('Q'); pad('switch', 0, a[1] - 20, { l: 'Set' }); pad('switch', 0, b[1] + 20, { l: 'Rst' }); tape('signal', { c: 'blue' }, [0, a[1] - 20], [100, a[1] - 20], [100, a[1]], a); tape('signal', { c: 'orange' }, [0, b[1] + 20], [100, b[1] + 20], [100, b[1]], b); tape('signal', { c: 'mint' }, q, [q[0] + 90, q[1]]); lamp('Q', q[0] + 90, q[1]); }),
+  counter: () => make(k => { const { tape, chip, seat } = k, p = chip('count', 170, 0), c = p('CK'), q = p('Q'); clock(k, 14, 0, c[1]); tape('signal', { c: 'white' }, [90, c[1]], c); tape('bus', { w: 4, c: 'mint' }, q, [q[0] + 100, q[1]]); seat('@seg:4', 'D', q[0] + 100, q[1]); }),
+  rom: () => make(k => { const { tape, chip, seat } = k, p = chip('count', 150, 0), c = p('CK'), q = p('Q'); clock(k, 24, 0, c[1]); tape('signal', { c: 'white' }, [90, c[1]], c); tape('bus', { w: 4, c: 'mint' }, q, [q[0] + 90, q[1]]); const r = seat('@rom:4,8', 'A', q[0] + 90, q[1], { data: '"HELLO, TAPEOUT "' }), o = r('Q'); tape('bus', { w: 8, c: 'blue' }, o, [o[0] + 110, o[1]]); seat('@crt:8', 'D', o[0] + 110, o[1]); }),
+  ram: () => make(k => { const { tape, pad, chip, seat } = k, p = chip('@ram:4,8', 240, 0), a = p('A'), d = p('D'), w = p('W'), c = p('CK'), q = p('Q'); pad('dip', 0, a[1] - 30, { w: 4, b: '1000', l: 'Addr' }); tape('bus', { w: 4, c: 'yellow' }, [0, a[1] - 30], [180, a[1] - 30], [180, a[1]], a); pad('dip', 0, d[1], { w: 8, b: '01010100', l: 'Data' }); tape('bus', { w: 8, c: 'blue' }, [0, d[1]], d); pad('switch', 0, w[1] + 30, { l: 'WE', on: true }); tape('signal', { c: 'orange' }, [0, w[1] + 30], [180, w[1] + 30], [180, w[1]], w); clock(k, 20, 200, c[1] + 60); tape('signal', { c: 'white' }, [290, c[1] + 60], [c[0], c[1] + 60], c); tape('bus', { w: 8, c: 'mint' }, q, [q[0] + 90, q[1]]); seat('@seg:8', 'D', q[0] + 90, q[1]); }),
+  pixels: () => { const d = Tape.EXAMPLES.pixels[2](); d.mods.main.notes = []; return d; },
+  screen: () => Tape.EXAMPLES.confetti[2](),
+  toggle: () => make(({ tape, pad, lamp, chip }) => { const p = chip('@toggle', 150, 0), t = p('T'), q = p('Q'); pad('switch', 0, t[1], { l: 'In' }); tape('signal', { c: 'blue' }, [0, t[1]], t); tape('signal', { c: 'mint' }, q, [q[0] + 90, q[1]]); lamp('Q', q[0] + 90, q[1]); }),
+  divider: () => make(k => { const { tape, lamp, chip } = k, p = chip('@div:4', 170, 0), c = p('CK'), q = p('Q'); clock(k, 6, 0, c[1]); tape('signal', { c: 'white' }, [90, c[1]], c); tape('signal', { c: 'mint' }, q, [q[0] + 90, q[1]]); lamp('Q', q[0] + 90, q[1]); }),
+  random: () => make(k => { const { tape, chip, seat } = k, p = chip('@rand:4', 170, 0), c = p('CK'), q = p('Q'); clock(k, 16, 0, c[1]); tape('signal', { c: 'white' }, [90, c[1]], c); tape('bus', { w: 4, c: 'mint' }, q, [q[0] + 90, q[1]]); seat('@seg:4', 'D', q[0] + 90, q[1]); }),
+  adder: () => { const d = Tape.EXAMPLES.adder[2](), m = d.mods.main, ends = m.strips.filter(s => s.t === 'glow').map(s => [s.x1, s.y1]); m.strips = m.strips.filter(s => s.t !== 'glow'); m.notes = []; m.pads = m.pads.filter(p => p.k !== 'probe').map(p => p.k === 'number' ? { ...p, k: 'dip', x: p.x, y: p.y - 10, b: [...p.v.toString(2).padStart(4, '0')].reverse().join('') } : p); ends.forEach(([x, y], i) => m.pads.push(Tape.port(i < 4 ? String(3 - i) : 'Co', x, y, 'R', 'out'))); return d; }
+};
+}

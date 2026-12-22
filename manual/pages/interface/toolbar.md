@@ -1,0 +1,51 @@
+# The toolbar
+
+The toolbar runs along the top and shows the tools for the mode you are in. There are no tabs. If a button is grey, hold the pointer over it to see why.
+
+## The four main tools
+
+| Tool | Key | What it does |
+| --- | --- | --- |
+| **Select** | <kbd>V</kbd> | Pick, move and box-select parts. Flip switches |
+| **Lay tape** | <kbd>W</kbd> | Join two pins. Drag between them, or click one and then the other |
+| **Probe** | <kbd>P</kbd> | Click a pin or tape to follow its signal in the Signals panel |
+| **Cut** | <kbd>X</kbd> | Click a strip or part to remove it |
+
+In Silicon, **Lay tape** becomes **Wire**, because transistors are joined with plain wire.
+
+## The groups in Logic
+
+| Group | Buttons |
+| --- | --- |
+| **History** | Undo, Redo |
+| **Tools** | Select, Lay tape, Probe, Cut |
+| **In your hand** | The part you are about to place, with its color, width and direction |
+| **Make** | **Make chip** packs the selection. **Duplicate** copies it. **Stamp** makes rows of copies |
+| **Arrange** | Rotate, Mirror, Tidy up, Align, Copy, Paste, Delete |
+| **Find** | **Quick place** finds any part by name |
+| **View** | Values on tape, Map, light or dark board, zoom |
+
+### In your hand
+
+Set the color and width **before** you place something and it arrives ready. Shift-click a pin on the board to copy its width.
+
+### The strip at the right end
+
+When there is one main thing to do next, it is a strip of tape at the right end: **Verify** in a level, **Exit debug**, or **Tape it out**. The sandbox has none.
+
+## Groups that come and go
+
+Select a RAM, a ROM or a display, and one extra group appears with its own tools. It leaves when you select something else.
+
+## In the other modes
+
+| Mode | Groups you will not see in Logic |
+| --- | --- |
+| **Silicon** | Rails (VDD, GND) and Devices (PMOS, NMOS, Node) |
+| **Debug** | Step gate by gate, stop when something happens, ask why, record and replay |
+| **Tapeout** | Process, era, clock speed, and overlays for slow paths, heat and clocks |
+| **Assemble** | Breadboard or PCB, jumper wire, meter, power, and the four PCB steps |
+
+## Make it yours
+
+Click the gear at the right end. Drag groups to reorder them, press **✕** to remove one, and add others from the shelf. **Reset** brings the original back. Each mode remembers its own arrangement.

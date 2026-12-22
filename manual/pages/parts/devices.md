@@ -1,0 +1,61 @@
+# Devices
+
+Devices connect a circuit to something outside it: your keyboard, the time, a network or a speaker.
+
+!!! note "Nothing connects by itself"
+    Network, Bluetooth and sound devices start switched off or simulated. A board can only use the real thing after you connect it yourself in the **Computer** panel. The choice is not saved with the board.
+
+## Input and time
+
+| Device | What it gives you |
+| --- | --- |
+| **Keyboard** | One bit per key, up to 60 keys. **Press** stays 1 while you hold a key. **Pulse** is 1 for one tick. Choose **Capture keys** so the board gets them and shortcuts do not. <kbd>Esc</kbd> gives them back |
+| **Timer** | A pulse every 1 to 60,000 milliseconds. **VSync** gives 60 a second, for moving pictures |
+| **Pointer display** | A screen that also reports where the mouse is and whether it is pressed |
+| **Clock divider** | A slower clock. It stays on for a number of ticks and off for the same number, from 1 to 8192 |
+| **Random** | A new random bit each time its input goes from 0 to 1. It always starts the same way, so a run can be repeated |
+
+:::board divider 230 | A divider makes a slower clock from a fast one.
+
+:::board random 230 | Four random sources side by side make a random digit.
+
+## Watching
+
+| Device | What it does |
+| --- | --- |
+| **Breakpoint probe** | Stops the board when a signal rises, falls or reaches a value |
+| **Event log** | Writes a line each time something happens. Click a line to go back to that tick |
+
+## Storage
+
+**VMem block** is a memory that works the way it does in Virtual Circuit Board. Its address and data are changed by toggling, one bit at a time. Use it when you bring a board over or want to follow a design made for that game. For anything new, a [RAM](memory.md#ram) is simpler.
+
+To keep something after you close the game, open the **Memory** panel and choose **Embed live**. The contents are then saved in the board.
+
+## Network
+
+| Device | What it does |
+| --- | --- |
+| **Wi-Fi** | Asks for a web page and gives you the bytes one by one |
+| **Wi-Fi, buffered** | The same, but it puts the whole answer into a memory for you |
+| **Ethernet** | A network card for a computer you built. It sends and receives packets through command and status registers |
+
+Ethernet gives your machine a small private network with an address of its own. It can call out to the internet but nothing outside can call in. **Local only** keeps every packet on your computer.
+
+## Bluetooth
+
+| Device | What it does |
+| --- | --- |
+| **Bluetooth LE** | Reads one value from a nearby gadget |
+| **Bluetooth sensor** | Stays connected and always holds the newest reading in 32 bits |
+| **Bluetooth radio** | Connect, read, write and subscribe, under your circuit's control |
+
+Each has a simulated version that behaves like the real one, so you can build and test with no hardware at all.
+
+## Sound
+
+**Audio out** plays samples that your circuit gives it, through your speakers or paired headphones. Fill its buffer a little ahead. It has a pin that tells you when there is room.
+
+## Pins and registers
+
+Select a device to see its pins in Inspect. The **Computer** panel shows its live state, what it last did and the numbers to write to its registers. The [device tables](../reference/words.md#device-registers) list them all.

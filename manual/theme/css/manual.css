@@ -1,0 +1,90 @@
+/* The colors and sizes of the game's own interface. */
+@font-face{font-family:Jost;font-weight:400;src:url(../fonts/Jost-400.ttf)}
+@font-face{font-family:Jost;font-weight:500;src:url(../fonts/Jost-500.ttf)}
+@font-face{font-family:Jost;font-weight:600;src:url(../fonts/Jost-600.ttf)}
+@font-face{font-family:Jost;font-weight:700;src:url(../fonts/Jost-700.ttf)}
+@font-face{font-family:"JetBrains Mono";font-weight:500;src:url(../fonts/JetBrainsMono-500.ttf)}
+@font-face{font-family:"JetBrains Mono";font-weight:700;src:url(../fonts/JetBrainsMono-700.ttf)}
+@font-face{font-family:"Permanent Marker";src:url(../fonts/PermanentMarker-Regular.ttf)}
+:root{color-scheme:dark;--bg:#0F131B;--panel:#080A0E;--raised:#1F2430;--well:#141822;--line:#2A3142;--card:#36415A;--white:#EEF1F3;--soft:#C3CBD2;--muted:#8A96AC;--mint:#44F5BB;--ink:#0B1512;--tint:#123A2F;--mono:"JetBrains Mono",ui-monospace,monospace;--top:58px}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg);scroll-padding-top:20px}
+body{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:var(--bg);color:var(--soft);font:400 17px/1.6 Jost,system-ui,sans-serif;overflow:hidden}
+a{color:var(--mint);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{color:#8CFAD6}
+:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+button,input{font:inherit;color:inherit}[hidden]{display:none!important}
+.off{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip{position:absolute;left:8px;top:-60px;z-index:9;background:var(--mint);color:var(--ink);padding:8px 14px;border-radius:4px}.skip:focus{top:8px}
+
+#top{flex:none;height:46px;display:flex;align-items:center;gap:16px;padding:0 16px;background:var(--panel)}
+.brand{font-size:19px;font-weight:700;color:var(--white);text-decoration:none}.brand span{font-weight:400;color:var(--muted)}
+#band{flex:none;height:7px;background:#07090B url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='7'%3E%3Cpath d='M0 1.5h15l5 4H5Z' fill='%2344F5BB' fill-opacity='.75'/%3E%3C/svg%3E")}
+#open{display:none;height:34px;margin-left:auto;padding:0 14px;background:var(--raised);border:0;border-radius:4px;color:var(--white);cursor:pointer}
+/* In the game, the game's own top bar and tape band sit above this page. */
+.game #top,.game #band{display:none}
+
+#shell{flex:1;display:grid;grid-template-columns:264px minmax(0,1fr) 232px;gap:5px;padding:5px;min-height:0}
+#nav,#main,#side{background:var(--panel);border-radius:5px;overflow:auto;scrollbar-color:var(--card) transparent;scrollbar-width:thin}
+#nav{display:flex;flex-direction:column;overflow:hidden}#main:focus{outline:0}
+#now{display:none;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--white);font-size:16px;font-weight:600}#back{display:grid;place-items:center;width:34px;height:34px;margin-left:-8px;border:0;border-radius:4px;background:none;color:var(--soft);cursor:pointer}#back[hidden]{display:none}#back:hover{background:var(--raised)}
+.find{flex:none;padding:12px}
+#q{width:100%;height:36px;padding:0 12px;background:var(--well);border:1px solid var(--line);border-radius:4px;font-size:16px}#q::placeholder{color:var(--muted)}#q:focus{border-color:var(--mint);outline:0}
+#tree,#hits{flex:1;overflow:auto;padding:0 8px 20px;scrollbar-width:thin;scrollbar-color:var(--card) transparent}
+#tree section{margin-bottom:14px}
+#tree h2{margin:0 0 2px;padding:4px 8px;font-size:14px;font-weight:600;color:var(--white)}
+#tree a{display:flex;align-items:center;gap:10px;min-height:30px;padding:2px 8px;border-radius:4px;color:var(--soft);text-decoration:none;font-size:15px;line-height:1.3}
+#tree a:hover{background:var(--well);color:var(--white)}
+#tree a i{flex:none;width:7px;height:7px;border:1.5px solid var(--card);border-radius:50%}#tree a.read i{background:var(--mint);border-color:var(--mint)}
+#tree a[aria-current]{background:var(--tint);color:var(--white);font-weight:500}
+#hits p{margin:4px 8px;color:var(--muted);font-size:15px}
+#hits a{display:block;padding:8px;border-radius:4px;color:var(--muted);text-decoration:none;font-size:14px;line-height:1.4}#hits a b{display:block;color:var(--white);font-size:15.5px;font-weight:500}#hits a:hover,#hits a:focus-visible{background:var(--well)}#hits mark{background:none;color:var(--mint)}
+
+#view{max-width:808px;margin:0 auto;padding:30px 34px 60px}
+h1,h2,h3{color:var(--white);line-height:1.2;text-wrap:balance}
+article h1{margin:0 0 14px;font-size:36px;font-weight:600;letter-spacing:-.01em}
+article h2{margin:44px 0 10px;font-size:25px;font-weight:600}
+article h3{margin:30px 0 8px;font-size:19.5px;font-weight:600}
+article h1+p{font-size:19.5px;line-height:1.5;color:var(--white)}
+p,ul,ol,dl{margin:0 0 16px}ul,ol{padding-left:24px}li{margin:5px 0}li::marker{color:var(--muted)}
+strong{color:var(--white);font-weight:600}
+code{font:500 .86em var(--mono);color:var(--white);background:var(--well);padding:2px 5px;border-radius:3px;overflow-wrap:anywhere}
+pre{margin:0 0 18px;padding:14px 16px;background:var(--well);border-radius:5px;overflow-x:auto;line-height:1.55}pre code{padding:0;background:none;font-size:14px;overflow-wrap:normal}
+kbd{display:inline-block;min-width:26px;padding:1px 7px 2px;font:500 13px/1.5 var(--mono);text-align:center;color:var(--white);background:var(--raised);border-radius:4px;box-shadow:0 2px 0 #04060A;white-space:nowrap}
+hr{border:0;height:1px;background:var(--line);margin:32px 0}
+.scroll{overflow-x:auto;margin:0 0 20px;scrollbar-width:thin;scrollbar-color:var(--card) transparent}
+table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45}
+th{padding:8px 12px 8px 0;text-align:left;color:var(--white);font-weight:600;border-bottom:1px solid var(--card);vertical-align:bottom}
+td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{color:var(--white)}td:last-child,th:last-child{padding-right:0}
+article img{display:block;width:100%;height:auto;border-radius:5px}
+.admonition{margin:0 0 20px;padding:14px 18px;background:var(--well);border-radius:5px}.admonition>:last-child{margin-bottom:0}.admonition-title{margin:0 0 4px;font-weight:600;color:var(--white)}.admonition.warning .admonition-title{color:#FF8A7A}
+
+figure{margin:0 0 24px}figcaption{margin-top:8px;font-size:15.5px;line-height:1.45;color:var(--muted)}figcaption strong{color:var(--soft)}
+.board{position:relative}.board canvas{display:block;width:100%;height:220px;border-radius:5px;background:#141A1F}
+.board canvas,.cmos svg{touch-action:manipulation}
+.try{position:absolute;right:10px;top:10px;height:34px;padding:0 14px;border:0;border-radius:4px;background:var(--mint);color:var(--ink);font-size:14.5px;font-weight:600;cursor:pointer}.try:hover{background:#8CFAD6}
+.cmos{background:#141A1F;border-radius:5px;padding:14px}.cmos svg{display:block;width:100%;height:auto;max-height:360px}.cmos g[role]{cursor:pointer}
+.truth{width:auto;font:500 15px var(--mono)}.truth caption{padding:0 0 8px;text-align:left;font:400 15.5px Jost,sans-serif;color:var(--muted)}
+.truth td,.truth th{min-width:56px;padding:6px 12px;text-align:center;border:1px solid var(--line);color:var(--soft);font-weight:500}.truth th{background:var(--well);color:var(--muted)}
+.truth td.s1{background:var(--tint);color:var(--mint)}.truth td.sX{color:#FF8A7A;background:repeating-linear-gradient(135deg,#FF6B5A22 0 5px,transparent 5px 10px)}.truth td.sZ{color:#B9A2FF;outline:1.5px dashed #A884FF;outline-offset:-5px}
+.states{display:grid;grid-template-columns:150px 1fr;gap:12px 20px;align-items:center;margin:0 0 22px}.states svg{width:150px;height:22px}.states p{margin:0}
+.tour{position:relative}.tour b{position:absolute;translate:-50% -50%;width:28px;height:28px;border-radius:50%;background:var(--mint);color:var(--ink);font:700 15px/28px Jost,sans-serif;text-align:center;box-shadow:0 0 0 3px #080A0ECC}
+ol.key{counter-reset:k;list-style:none;padding:0}ol.key li{counter-increment:k;position:relative;padding-left:42px;margin:12px 0}ol.key li::before{content:counter(k);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--tint);color:var(--mint);font-weight:700;font-size:14.5px;line-height:26px;text-align:center}
+.go{list-style:none;padding:0;margin:0 0 24px;border-top:1px solid var(--line)}.go li{margin:0;border-bottom:1px solid var(--line)}.go a{display:block;padding:12px 0;color:var(--soft);text-decoration:none}.go a strong{display:block;color:var(--mint);font-size:18.5px;font-weight:500}.go a:hover strong{text-decoration:underline}
+.turn{display:flex;justify-content:space-between;gap:16px;margin-top:48px;padding-top:18px;border-top:1px solid var(--line)}.turn a{color:var(--white);text-decoration:none;font-size:18px}.turn a:hover{color:var(--mint)}.turn small{display:block;color:var(--muted);font-size:14px}.turn .next{text-align:right;margin-left:auto}
+
+#side{padding:18px 16px}#side h2{margin:0 0 8px;font-size:14px;font-weight:600;color:var(--white)}
+#toc a{display:block;padding:4px 0;color:var(--muted);text-decoration:none;font-size:15px;line-height:1.35}#toc a:hover{color:var(--white)}#toc a.here{color:var(--mint)}
+@media(max-width:1080px){#shell{grid-template-columns:248px minmax(0,1fr)}#side{display:none}}
+/* Phones, and the Learn panel beside the board. */
+@media(max-width:760px){
+  #shell{grid-template-columns:minmax(0,1fr);position:relative}#open{display:block}
+  .game #top{display:flex;height:42px;padding:0 5px 0 14px}.game .brand{display:none}.game #now{display:block}
+  #nav{display:none;position:absolute;inset:5px;z-index:5}.contents #nav{display:flex}.contents #main{visibility:hidden}
+  #tree a{min-height:40px;font-size:16px}
+  #view{padding:22px 18px 48px}article h1{font-size:29px}article h2{font-size:22px;margin-top:36px}
+  body{font-size:16.5px}article h1+p{font-size:18px}
+  .states{grid-template-columns:96px 1fr}.states svg{width:96px}.tour b{width:22px;height:22px;font-size:12.5px;line-height:22px}
+  .try{position:static;margin-top:8px;width:100%;height:40px}
+  table{font-size:15px}
+}
+@media(prefers-reduced-motion:no-preference){.go a strong,#tree a{transition:color .12s}}

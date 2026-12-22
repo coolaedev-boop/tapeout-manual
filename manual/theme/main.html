@@ -1,0 +1,47 @@
+{%- macro link(item) -%}
+<a href="{{ item.url|url }}" data-url="{{ item.url }}"{% if item.active %} aria-current="page"{% endif %}><i></i>{{ item.title }}</a>
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{% if page and page.is_homepage %}{{ config.site_name }}{% elif page %}{{ page.title }} · {{ config.site_name }}{% else %}{{ config.site_name }}{% endif %}</title>
+{% if page and page.is_homepage %}<meta name="claude:search" content="The player manual for Tapeout, a digital circuit game. A dark documentation site with a contents list, search and small working circuit boards whose switches can be clicked. It explains the interface, every part from logic gates to memory and displays, testing, debugging, programming, making a chip and putting it on a circuit board.">
+{% endif %}<meta name="description" content="{% if page and page.meta and page.meta.description %}{{ page.meta.description }}{% else %}{{ config.site_description }}{% endif %}">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="{{ 'css/manual.css'|url }}">
+</head>
+<body data-root="{{ base_url }}">
+<a class="skip" href="#main">Skip to the page</a>
+<header id="top"><a class="brand" href="{{ nav.homepage.url|url }}">Tapeout <span>manual</span></a><button id="back" aria-label="Back" hidden><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.500"/></svg></button><b id="now"></b><button id="open" aria-expanded="false" aria-controls="nav">Contents</button></header>
+<div id="band" aria-hidden="true"></div>
+<div id="shell">
+<nav id="nav" aria-label="Contents">
+<div class="find"><label for="q" class="off">Search the manual</label><input id="q" type="search" placeholder="Search" autocomplete="off" spellcheck="false"></div>
+<div id="tree">
+{% for group in nav %}<section><h2>{{ group.title }}</h2>
+{% for item in group.children %}{{ link(item) }}
+{% endfor %}</section>
+{% endfor %}</div>
+<div id="hits" role="region" aria-live="polite" aria-label="Search results" hidden></div>
+</nav>
+<main id="main" tabindex="-1">
+<div id="view">
+{% if page %}<article data-url="{{ page.url }}">
+{{ page.content }}
+</article>
+<footer class="turn">{% if page.previous_page %}<a href="{{ page.previous_page.url|url }}"><small>Back</small>{{ page.previous_page.title }}</a>{% else %}<span></span>{% endif %}{% if page.next_page %}<a class="next" href="{{ page.next_page.url|url }}"><small>Next</small>{{ page.next_page.title }}</a>{% endif %}</footer>
+{% else %}{% block content %}{% endblock %}{% endif %}
+</div>
+</main>
+<aside id="side" aria-label="On this page"><div id="toc">{% if page and page.toc %}<h2>On this page</h2>
+{% for t in page.toc %}{% for h in t.children %}<a href="{{ h.url }}">{{ h.title }}</a>
+{% endfor %}{% endfor %}{% endif %}</div></aside>
+</div>
+<script src="{{ 'js/engine.js'|url }}"></script>
+<script src="{{ 'js/draw.js'|url }}"></script>
+<script src="{{ 'js/boards.js'|url }}"></script>
+<script src="{{ 'js/search-data.js'|url }}"></script>
+<script src="{{ 'js/manual.js'|url }}"></script>
+</body>
+</html>
