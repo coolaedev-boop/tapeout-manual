@@ -10,9 +10,9 @@ Every board uses the same window. One rule tells you where to look: **the left f
 <li markdown="1">**Toolbar.** Everything you can do right now, in groups. It changes with the mode. See [The toolbar](toolbar.md).</li>
 <li markdown="1">**Left side.** The Browser lists everything on the board. The Map shows the whole board small. In a level, the Lesson is here too.</li>
 <li markdown="1">**Board.** Where you build. It is always there and always live.</li>
-<li markdown="1">**Right side.** Inspect shows whatever you selected and lets you change it. Test bench, Debug and Budget open here.</li>
-<li markdown="1">**Panel bar.** One icon for each panel. Click to open it, click again to close it. **＋** adds more.</li>
-<li markdown="1">**Bottom.** The Parts tray, with every tape, gate and chip. Signals shares this space.</li>
+<li markdown="1">**Right side.** Inspect shows whatever you selected and lets you change it. Memory, Code, Test bench, Debug and Budget open here.</li>
+<li markdown="1">**Panel bar.** One icon for each panel, the same ones on every board. Click to open it, click again to close it. **＋** adds more.</li>
+<li markdown="1">**Bottom.** The Parts tray, with every tape, gate and chip. Signals and the Console share this space, and Memory fits here too.</li>
 <li markdown="1">**Tape deck.** Play, step and rewind the clock. See [Run and rewind](tape-deck.md).</li>
 </ol>
 
@@ -34,8 +34,9 @@ When you zoom far out, chips turn into labeled blocks so that a large board stay
 - Drag a box over empty board to select several.
 - Click a switch or a single DIP slider to flip it.
 - Double-click a chip to go inside.
+- Double-click a memory to pull out its tape.
 - Right-click a strip of tape to remove it.
 
 ## If you are lost
 
-Press <kbd>Esc</kbd>. It closes one thing at a time: a menu, then the part in your hand, then an open panel, then one level up. Holding <kbd>Alt</kbd> shows a letter on every button.
+Press <kbd>Esc</kbd>. It closes one thing at a time: a menu, then the part in your hand, then a memory you pulled out, then an open panel, then one level up. Holding <kbd>Alt</kbd> shows a letter on every button.

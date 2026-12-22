@@ -3,7 +3,7 @@
 Devices connect a circuit to something outside it: your keyboard, the time, a network or a speaker.
 
 !!! note "Nothing connects by itself"
-    Network, Bluetooth and sound devices start switched off or simulated. A board can only use the real thing after you connect it yourself in the **Computer** panel. The choice is not saved with the board.
+    Network, Bluetooth and sound devices start switched off or simulated. A board can only use the real thing after you select it and connect it yourself in Inspect. The choice is not saved with the board.
 
 ## Input and time
 
@@ -24,13 +24,13 @@ Devices connect a circuit to something outside it: your keyboard, the time, a ne
 | Device | What it does |
 | --- | --- |
 | **Breakpoint probe** | Stops the board when a signal rises, falls or reaches a value |
-| **Event log** | Writes a line each time something happens. Click a line to go back to that tick |
+| **Event log** | Writes a line in the Console each time something happens. Click a line to go back to that tick |
 
 ## Storage
 
 **VMem block** is a memory that works the way it does in Virtual Circuit Board. Its address and data are changed by toggling, one bit at a time. Use it when you bring a board over or want to follow a design made for that game. For anything new, a [RAM](memory.md#ram) is simpler.
 
-To keep something after you close the game, open the **Memory** panel and choose **Embed live**. The contents are then saved in the board.
+To keep something after you close the game, open **Memory → What it starts with** and choose **Start with what’s in it now**. The contents are then saved in the board.
 
 ## Network
 
@@ -58,4 +58,4 @@ Each has a simulated version that behaves like the real one, so you can build an
 
 ## Pins and registers
 
-Select a device to see its pins in Inspect. The **Computer** panel shows its live state, what it last did and the numbers to write to its registers. The [device tables](../reference/words.md#device-registers) list them all.
+Select a device to see its pins, its live state, what it last did and the numbers to write to its registers. On a computer you also find it in the Browser under **Plugged in**. The [device tables](../reference/words.md#device-registers) list them all.

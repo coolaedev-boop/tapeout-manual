@@ -4,15 +4,25 @@ Some boards hold hundreds of thousands of gates. These tools keep them manageabl
 
 ## Make many at once
 
-Select a part and choose **Stamp**, or open the **Scale** panel.
+Select a part and choose **Stamp**. Set the count, the direction and the wires in your hand, then click the board. Pull the end of the row for more copies.
 
-| Pattern | Result | Use it for |
+| Wires | Result | Use it for |
 | --- | --- | --- |
-| **Grid** | Separate copies | Four processor cores |
+| **One each** | Separate copies | Four processor cores |
 | **Chain** | Each copy's output goes to the next one's input | An adder, a shift register |
-| **Fan out** | One bus is shared out, one bit to each copy, and the answers are joined again | An eight-bit register from a one-bit one |
+| **Shared out** | One bus is shared out, one bit to each copy, and the answers are joined again | An eight-bit register from a one-bit one |
 
-Stamp makes 2, 4, 8 or 16 copies. For a chip in any width, use **Repeat** in the [Chip builder](../parts/library.md#repeat).
+### Many parts at once
+
+Drag a box over several parts and Inspect offers what you can do to all of them:
+
+| Choose | Result |
+| --- | --- |
+| **Line up**, **Turn** | Straight edges, even gaps, quarter turns and mirrors |
+| **Gather to ribbon**, **Split a ribbon** | One wire from each part becomes a bus, or a bus becomes one wire for each part |
+| **Wire by name** | Joins pins with matching names, such as `A[7:0]` to `XOR[7:0].A` |
+| **Find a path** | Shows the way from one selected part to another |
+| **Make chip** | Packs them into one part |
 
 ## Keep it tidy
 
@@ -26,7 +36,7 @@ None of these changes how the circuit works, and the clock keeps its place.
 ## Find your way
 
 - <kbd>M</kbd> shows the map. Click it to jump.
-- **Notes** keeps bookmarks. Each one remembers a place and a zoom level.
+- The Map keeps **saved places**. Each one remembers where you were and how close.
 - **Browser** has a search box for names.
 - When you zoom out, chips become labeled blocks.
 

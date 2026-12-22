@@ -47,6 +47,12 @@ A screen without an address. It takes pixels one after another, from left to rig
 | Cursor | Where the next pixel goes |
 | FrameDone | A pulse after the last pixel |
 
+## Make it bigger
+
+Select a screen and choose **Bigger** in Inspect. Its picture lifts off the board and floats, and you can drag its corner. Put it anywhere while you work on the circuit behind it. **Full screen** is for playing.
+
+A framebuffer is also a memory, so **Memory** in Inspect shows its pixels as words, and you can change them there.
+
 ## Section note
 
 A strip of masking tape with your words on it. It connects to nothing and it costs nothing. A board with labels is much easier to come back to.

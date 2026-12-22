@@ -41,7 +41,36 @@ Like RAM, but the circuit cannot change it. You fill it before you run, usually 
 
 ## See and change what is inside
 
-Select a memory and press <kbd>Shift</kbd> <kbd>F4</kbd>. The **Memory** panel lists every word. Click one to type a new value. Words that were just written light up.
+A memory part is a strip of tape on a card, and you can change it at any time, even while the clock runs. There are three ways to see the same words.
+
+| Way | How | Best for |
+| --- | --- | --- |
+| **Pull it out** | Double-click the part. Its tape comes out of the card. Drag the end for more, and press <kbd>Esc</kbd> to roll it in | A quick look or a small change |
+| **The panel** | Click Memory in the panel bar, or press <kbd>Shift</kbd> <kbd>F4</kbd> | Working on one memory while you build |
+| **Wide** | Drag the panel to the bottom, or choose the **Computer** layout | Programs, text and pictures, 16 words to a row |
+
+![A ROM with its tape pulled out on the board](../img/memory.png)
+
+- **Click a hole** to flip that bit. A black dot is 1.
+- **Click an address**, then type the word in hex, as a number or as a letter. <kbd>Enter</kbd> goes to the next word.
+- **00**, **FF**, **Add 1** and **Invert** change the word you picked.
+- **Follow** keeps the word being read in view. Scrolling turns it off.
+- Green is being read. Amber was just written.
+- The search field takes an address, a name or a value. Put text in quotes to find letters.
+
+A ROM keeps what you punch, and **Undo** takes it back. A RAM changes for now, and rewinding takes it back. To make a RAM start with what it holds, open **What it starts with** and choose **Start with what’s in it now**.
+
+### Files
+
+Select the part and the toolbar shows **Load file** and **Save file**. If a file is larger than the memory, Tapeout fills what fits and tells you.
+
+### Keep some of it
+
+**Reset** puts every memory back to what it started with. Under **Keep through Reset** you can name a range of addresses that stays as it is, such as a high score.
+
+### Who wrote that?
+
+**Last writes** lists the newest changes with their tick, the old value and the new one. Click a line to go back to that moment.
 
 To write a program instead of numbers, press <kbd>F4</kbd>. See [Write programs](../guides/code.md).
 

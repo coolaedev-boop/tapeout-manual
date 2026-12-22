@@ -10,7 +10,7 @@ A processor does three things over and over: fetch an instruction, work out what
 | **Program memory** | Holds the instructions | [ROM](../parts/memory.md#rom) |
 | **Decoder** | Turns an instruction into control signals | Gates, or a small ROM |
 | **Registers** | Hold the numbers in use | [Register file](../parts/memory.md#register-file) |
-| **ALU** | Calculates | [Chip builder](../parts/library.md#alu) or your own |
+| **ALU** | Calculates | [The library](../parts/library.md#alu) or your own |
 | **Data memory** | Holds everything else | [RAM](../parts/memory.md#ram) |
 
 ## An order that works
@@ -24,6 +24,10 @@ A processor does three things over and over: fetch an instruction, work out what
 
 Test each step before the next one. Zone 4 of the campaign leads you through the same path.
 
+## Watch one instruction
+
+On a board with a processor, the tape deck has **Step by**: Tick, Clock or Instruction. Choose **Instruction** and press **Step**. Inspect shows the instruction, which stage it is in and what it changed. Rewind works the same way, one instruction back.
+
 ## Talk to the outside
 
 Give each device an address, as if it were memory. When the processor writes to that address, enable the device instead of the RAM.
@@ -32,7 +36,7 @@ Give each device an address, as if it were memory. When the processor writes to 
 - A keyboard for input
 - A timer, so that a game runs at a steady speed
 
-See [Devices](../parts/devices.md) for more.
+The Browser lists these under **Plugged in**, with a lamp for each. Whatever your computer prints appears in the **Console** at the bottom, and you can type there. See [Devices](../parts/devices.md) for more.
 
 ## More than one core
 

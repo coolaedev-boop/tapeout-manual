@@ -16,7 +16,7 @@ These are in **Projects → Examples**:
 ## Connect a device
 
 1. Place the device from **Parts → Devices**.
-2. Select it, or open the **Computer** panel.
+2. Select it on the board, or under **Plugged in** in the Browser. Its settings are in Inspect.
 3. Choose **Simulated** to begin with. Everything works with no hardware.
 4. To use the real thing, choose **Connect** and pick your device from the list.
 

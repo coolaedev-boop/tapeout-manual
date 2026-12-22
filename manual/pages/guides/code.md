@@ -6,7 +6,7 @@ A processor on your board can run programs that you write in Tapeout. Every step
 
 1. Open **Projects → Computers → Tapeout-8 Computer**.
 2. Press <kbd>F4</kbd>. The code opens beside the board.
-3. Change something and press <kbd>Ctrl</kbd> <kbd>Enter</kbd>. The program is built, loaded into the ROM and started.
+3. Change something and press <kbd>Ctrl</kbd> <kbd>Enter</kbd>. The program is built, loaded into the ROM and started. The words it became are in [Memory](../parts/memory.md#see-and-change-what-is-inside).
 
 ## Follow a program
 
@@ -63,7 +63,7 @@ Adding, subtracting and the logic instructions set two flags: **Z** for zero and
 
 If you design a processor with its own instructions, choose **Your own instruction set**. A file called `machine.isa` opens. List each instruction and its bits, and the editor understands your language at once.
 
-Full help while typing arrives when your machine proves it can compute anything. Tapeout tests that on a private copy: it runs each instruction and then a short program with a loop and a decision. If something is missing, the **Machine** panel says what.
+Full help while typing arrives when your machine proves it can compute anything. Tapeout tests that on a private copy: it runs each instruction and then a short program with a loop and a decision. If something is missing, the editor says what.
 
 ## Make the editor yours
 

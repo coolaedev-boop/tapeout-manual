@@ -21,6 +21,15 @@ On a Mac, <kbd>Cmd</kbd> works wherever this page says <kbd>Ctrl</kbd>.
 | <kbd>1</kbd> to <kbd>9</kbd> | Quick bar: Switch, LED, NOT, AND, OR, XOR, MUX, DFF, Net tunnel. Hover a tile and press a number to change it |
 | <kbd>Ctrl</kbd> <kbd>Space</kbd> | Show or hide Parts |
 
+## Memory
+
+| Key | Does |
+| --- | --- |
+| <kbd>Shift</kbd> <kbd>F4</kbd> | Open Memory |
+| Double-click a memory part | Pull out its tape |
+| <kbd>Enter</kbd>, in a word | Keep it and go to the next word |
+| <kbd>↑</kbd>, <kbd>↓</kbd> | The word before, the word after |
+
 ## Editing
 
 | Key | Does |
@@ -58,8 +67,7 @@ On a Mac, <kbd>Cmd</kbd> works wherever this page says <kbd>Ctrl</kbd>.
 | --- | --- |
 | <kbd>F2</kbd> | The campaign |
 | <kbd>F3</kbd> | Debug |
-| <kbd>F4</kbd> | Code, on a board with memory |
-| <kbd>Shift</kbd> <kbd>F4</kbd> | Memory |
+| <kbd>F4</kbd> | Code |
 | <kbd>F5</kbd> | Transistors inside the selected gate |
 | <kbd>F6</kbd> | The stats line |
 | <kbd>F11</kbd> | Full screen |

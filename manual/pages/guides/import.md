@@ -4,18 +4,19 @@ Tapeout reads boards from Virtual Circuit Board and circuits written in Verilog.
 
 ## From Virtual Circuit Board
 
-1. Choose **Projects → Imports → Import** and pick a `.vcb` file.
-2. Look at the report. It lists what will work and what will not. Click a line to see the place on the board.
-3. Choose what to do:
+Drop a `.vcb` file on the window, or choose **Projects → Imports → Import**. It opens as a board, with the same pixels it had in Virtual Circuit Board.
 
-| Choice | Result |
-| --- | --- |
-| **Run source** | Runs the board exactly as it was, tick for tick |
-| **Convert** | Makes an ordinary Tapeout board that you can edit |
+![A Virtual Circuit Board file, open in Tapeout](../img/vcb.png)
 
-Your original file is never changed.
+1. **Look around and run it.** The tape deck works as on any board, exactly tick for tick. Click a pixel and Inspect tells you its ink, its value and what it will turn into.
+2. **Choose Turn into tape**, the strip at the right end of the toolbar. The pixels become gates, tape and chips that you can edit. If something has no match, it gets a ring on the board and a line in the report.
+3. **Compare.** The toolbar now has **Original** and **Tape**, so you can switch between the two or keep the original beside your board. **Undo** brings it back.
 
-A converted board can run in simpler and faster ways. The **VCB** panel shows how each part of it is being run, from exact copy to built-in Tapeout parts. If the board's program is kept as a listing, choose **Assemble listing** before you run it.
+Your file is never changed.
+
+With nothing selected, Inspect shows **How it runs**. **Tapeout parts** is fast. **Exact copy** keeps every tick the same as in the original, which some boards need. Names you give to traces are remembered for that file.
+
+If the board's program is kept as a listing, open it in [Code](code.md) and choose **Assemble and load**. A saved memory goes in with [**Load file**](../parts/memory.md#files).
 
 ## From Verilog
 

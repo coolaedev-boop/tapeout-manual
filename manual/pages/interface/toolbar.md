@@ -31,11 +31,18 @@ Set the color and width **before** you place something and it arrives ready. Shi
 
 ### The strip at the right end
 
-When there is one main thing to do next, it is a strip of tape at the right end: **Verify** in a level, **Exit debug**, or **Tape it out**. The sandbox has none.
+When there is one main thing to do next, it is a strip of tape at the right end: **Verify** in a level, **Grade** in a challenge, **Exit debug**, or **Tape it out**. The sandbox has none.
 
 ## Groups that come and go
 
-Select a RAM, a ROM or a display, and one extra group appears with its own tools. It leaves when you select something else.
+One extra group appears when it is useful, and leaves again:
+
+| When | Group |
+| --- | --- |
+| You select a memory | **Edit**, **Load file**, **Save file** |
+| You select a screen | **Bigger**, **Match widths** |
+| The board is a computer | **Boot**, **Save disk**, **Type into it** |
+| The board came from Virtual Circuit Board | **Original**, **Tape** |
 
 ## In the other modes
 

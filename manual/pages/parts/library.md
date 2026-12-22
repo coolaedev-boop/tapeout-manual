@@ -1,8 +1,8 @@
 # Ready-made chips
 
-The **Chip builder** makes common chips in any size you ask for. They are ordinary circuits. You can open them, study them and change them.
+These are common chips in any size you ask for. They are ordinary circuits. You can open them, study them and change them.
 
-Open the panel from **＋** in the panel bar. Choose a chip, set its width, and choose **Place**.
+Pick one from **Parts → Library**. Set its width in the toolbar while it is in your hand, then click the board. You can change the width later in Inspect.
 
 ## Adder
 
@@ -36,11 +36,11 @@ Several separate RAMs behind one set of pins. **Sel** chooses which one you read
 
 ## Bus adapter
 
-Joins buses of different widths. Tapeout never changes a width without asking, so this part makes it plain which bits are kept. Going wider, it fills the new bits with 0, or copies the sign so that a negative number stays negative. **Offset** starts from a higher bit.
+Joins buses of different widths. When you join two that do not match, Tapeout offers one at the end of the wire. Tapeout never changes a width without asking, so this part makes it plain which bits are kept. Going wider, it fills the new bits with 0, or copies the sign so that a negative number stays negative. **Offset** starts from a higher bit.
 
 ## Repeat
 
-Takes one of **your** chips and makes a row of them. Choose for each pin what happens:
+Takes one of **your** chips and makes a row of them. Use [Stamp](../guides/scale.md#make-many-at-once), and choose for each pin what happens:
 
 - **Its own.** Each copy gets one bit of a bus.
 - **Shared.** Every copy gets the same signal.

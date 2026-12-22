@@ -11,7 +11,7 @@
 | Tape will not connect | The widths are different | Use a [bus adapter](../parts/library.md#bus-adapter), Split or Merge |
 | The clock keys are grey | Nothing on this board uses a clock | Nothing is wrong |
 | A button is grey | It does not apply right now | Hold the pointer over it to see why |
-| Editing is blocked | You are in the past, in Debug, or in a read-only part | Choose **Live**, or press <kbd>Esc</kbd> |
+| Editing is blocked | You are in the past, in Debug, or in a read-only part | Drag the tape all the way right, or press <kbd>Esc</kbd> |
 
 ## In a level
 
@@ -26,7 +26,7 @@
 | You see | Do this |
 | --- | --- |
 | The board runs slower than the number you set | That number is a target. Close **Signals** recordings you do not need, or set **Max** |
-| The window feels slow on a huge board | Zoom in, and turn off **Values** and **Pulses** in Board look |
+| The window feels slow on a huge board | Zoom in, and turn off **Values** in the toolbar and **Signal pulses** in Options |
 
 ## The window
 

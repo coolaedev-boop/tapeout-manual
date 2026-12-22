@@ -11,6 +11,14 @@ Open **Projects** and choose **Examples**, **Labs** or **Computers**. Each opens
 | 4-bit ALU | Choosing between operations |
 | 2-bit counter | Clocks and feedback |
 
+## Memory basics
+
+A small board with a ROM, a RAM and a register file, each with switches on its pins. Write a word, read it back, wind back past the write and see it go. Do this one before you build a processor.
+
+## How a lab works
+
+The steps are on the left, where a level has its lesson. Each step ticks itself off when you have done it. Nothing else changes: it is an ordinary board, so you can take it apart.
+
 ## Silicon labs
 
 These need a [chip spec](tapeout.md), and each one has it set already.
@@ -42,7 +50,7 @@ A chain that is too slow for its clock. Fix it, then **Grade** it.
 
 ## Engineering challenges
 
-Six larger exercises. You improve a design, explain what was holding it back, and then the same idea is tested on a new problem.
+Six larger exercises. The limits are strips on the left, and a strip turns red when you go over. Improve the design and press **Grade**. Then explain what was holding it back, and the same idea is tested on a new problem.
 
 ## Games and tools to explore
 

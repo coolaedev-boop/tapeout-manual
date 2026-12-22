@@ -20,29 +20,22 @@ With tape on, a panel stays until you close it. Without tape, it closes when you
 
 | Panel | Shows |
 | --- | --- |
-| **Lesson** | What this level wants, and its hints |
-| **Browser** | Everything on the board as a list. Double-click a chip to go inside |
-| **Map** | The whole board. Click to go there |
+| **Lesson** | What this level, lab or challenge wants. Steps tick themselves off as you do them |
+| **Browser** | Everything on the board as a list. Double-click a chip to go inside. On a computer it also lists what is plugged in |
+| **Map** | The whole board, and the places you saved. Click to go there |
 | **Parts** | Every tape, gate, chip and device you can place |
 | **Signals** | Values over time, drawn as pen lines on chart paper |
-| **Inspect** | The selected part and its settings |
-| **Test bench** | Inputs, outputs and the table of every case |
-| **Debug** | Stops, pinned signals and the way into Debug |
-| **Telemetry** | Tick, speed and how busy the board is |
-| **Gate steps** | The order in which the last answer was worked out |
-| **Log** | Stops, memory writes and device events, with their ticks |
+| **Console** | What your computer prints, with a place to type. **Event log** shows stops, memory writes and device events |
+| **Inspect** | Whatever you selected, and what you can do to it. With nothing selected, the board itself |
+| **Memory** | Every word in every ROM, RAM, register file and screen. [More about it](../parts/memory.md#see-and-change-what-is-inside) |
 | **Code** | The program editor |
-| **Memory** | What a RAM or ROM holds, word by word |
+| **Test bench** | Inputs, outputs and the table of every case |
+| **Debug** | Stops, pinned signals, the gate by gate list and the way into Debug |
+| **Telemetry** | Tick, speed and how busy the board is |
 | **Budget** | Size, pins, speed, power and sign-off |
-| **Scale** | Rows of copies, tiling and alignment |
-| **Chip builder** | Ready-made chips in the width you choose |
-| **Computer** | Keyboard, disk, network, Bluetooth and other devices |
-| **Display** | The size and pixel format of a screen |
-| **Notes** | Notes, sections and saved views of the board |
-| **Board look** | Light or dark board, tape color, values and pulses |
 | **Learn** | This manual, beside your board |
 
-Panels that need something special, such as Lab or VCB, appear by themselves when a board has it.
+The list is short on purpose. **A tool lives where its thing lives:** to change something, touch it on the board, or select it and look in Inspect. Only things that cover the whole board get a panel.
 
 ## Layouts
 
@@ -52,7 +45,7 @@ A layout is a saved arrangement of panels. Choose one from the menu at the top r
 | --- | --- |
 | **Builder** | Learning and small boards. Everything has a place |
 | **Wide board** | Large boards. Only Parts and a small map |
-| **Computer** | Writing programs. Code on the left, memory on the right |
+| **Computer** | Writing programs. Code on the left, a wide memory under the board |
 | **Debugger** | Hunting for a fault. Long signal charts |
 | **Chip maker** | Size, speed and power |
 | **Desk** | Assemble |
