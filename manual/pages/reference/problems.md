@@ -13,6 +13,13 @@
 | A button is grey | It does not apply right now | Hold the pointer over it to see why |
 | Editing is blocked | You are in the past, in Debug, or in a read-only part | Drag the tape all the way right, or press <kbd>Esc</kbd> |
 
+## Opening a board
+
+| You see | Do this |
+| --- | --- |
+| **This board didn't open** | Its file is damaged, and the line below says where. **Try again**, or choose **Show the file** and put back a copy |
+| A board stays on the loading screen | Very big boards need a second or two. **Cancel** always works, and your last board is still there |
+
 ## In a level
 
 | You see | Do this |
@@ -36,6 +43,7 @@
 | Everything has vanished except the board | Press <kbd>Tab</kbd> |
 | The layout is a mess | Open the layout menu and choose **Put it back** |
 | Text is too small | **Options → Display → Interface size** |
+| The movement bothers you | **Options → Accessibility → Reduce motion** |
 
 ## Still stuck
 

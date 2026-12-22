@@ -21,6 +21,8 @@ Continue your last board, carry on with the campaign, or start something new. Th
 
 Right-click a project to rename it, copy it or show its file.
 
+Most boards open at once. A very big one shows its name and a strip of tape that is laid as the work gets done. **Cancel** takes you back.
+
 ## Learn
 
 This manual. It opens in the same window, and your board waits where you left it.
@@ -30,7 +32,7 @@ This manual. It opens in the same window, and your board waits where you left it
 | Section | What you can change |
 | --- | --- |
 | **Display** | Light or dark board, interface size from 85% to 130%, full screen, full or quiet tape color |
-| **Accessibility** | Colorblind palette, less motion, Bobbin, signal pulses, and **Spec only**, which hides the story and shows only what a circuit must do |
+| **Accessibility** | Colorblind palette, **Reduce motion**, Bobbin, signal pulses, and **Spec only**, which hides the story and shows only what a circuit must do |
 | **Audio** | Sound effects and their volume |
 | **Workbench** | Words under the tools, panels that close by themselves, the stats line, the map, and resetting layouts |
 | **Controls** | The list of keys |
@@ -38,3 +40,5 @@ This manual. It opens in the same window, and your board waits where you left it
 | **About** | Version and licenses |
 
 Changes apply at once and are saved.
+
+**Reduce motion** stops everything that slides, swings or shakes. Screens change in one cut, and the reels stand still. Signals, lamps and loading strips still change, because they tell you something. It is on from the start if your computer already asks for less motion.

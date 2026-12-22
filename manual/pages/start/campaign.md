@@ -25,6 +25,8 @@ After Zone 1 you can do Zones 2 and 3 in either order. Dashed branches on the ma
 - If a test fails, the switches are set to the first failing case and the wrong output is marked. Fix it and verify again.
 - Some parts may be missing from the tray on purpose. The level wants you to build them.
 
+Finishing a level or a zone plays a short scene the first time. Press any key to skip it.
+
 ## Hints
 
 Press <kbd>H</kbd> for a hint. There are four, and each one says more than the last. After the fourth, **Guided solution** shows a working circuit and opens the next level. The level is then marked for another try, so you can come back and do it by yourself.

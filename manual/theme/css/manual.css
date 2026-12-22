@@ -25,7 +25,7 @@ button,input{font:inherit;color:inherit}[hidden]{display:none!important}
 
 #shell{flex:1;display:grid;grid-template-columns:264px minmax(0,1fr) 232px;gap:5px;padding:5px;min-height:0}
 #nav,#main,#side{background:var(--panel);border-radius:5px;overflow:auto;scrollbar-color:var(--card) transparent;scrollbar-width:thin}
-#nav{display:flex;flex-direction:column;overflow:hidden}#main:focus{outline:0}
+#nav{display:flex;flex-direction:column;overflow:hidden}#main,#side{overflow-x:hidden}#main:focus{outline:0}
 #now{display:none;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--white);font-size:16px;font-weight:600}#back{display:grid;place-items:center;width:34px;height:34px;margin-left:-8px;border:0;border-radius:4px;background:none;color:var(--soft);cursor:pointer}#back[hidden]{display:none}#back:hover{background:var(--raised)}
 .find{flex:none;padding:12px}
 #q{width:100%;height:36px;padding:0 12px;background:var(--well);border:1px solid var(--line);border-radius:4px;font-size:16px}#q::placeholder{color:var(--muted)}#q:focus{border-color:var(--mint);outline:0}

@@ -9,7 +9,7 @@ Drop a `.vcb` file on the window, or choose **Projects → Imports → Import**.
 ![A Virtual Circuit Board file, open in Tapeout](../img/vcb.png)
 
 1. **Look around and run it.** The tape deck works as on any board, exactly tick for tick. Click a pixel and Inspect tells you its ink, its value and what it will turn into.
-2. **Choose Turn into tape**, the strip at the right end of the toolbar. The pixels become gates, tape and chips that you can edit. If something has no match, it gets a ring on the board and a line in the report.
+2. **Choose Turn into tape**, the strip at the right end of the toolbar. The pixels become gates, tape and chips that you can edit. If something has no match, it gets a ring on the board and a line in the report. A big file takes a moment. You can look around while it works, or press **Cancel**.
 3. **Compare.** The toolbar now has **Original** and **Tape**, so you can switch between the two or keep the original beside your board. **Undo** brings it back.
 
 Your file is never changed.
