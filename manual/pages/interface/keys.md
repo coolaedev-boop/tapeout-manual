@@ -32,6 +32,22 @@ On a Mac, <kbd>Cmd</kbd> works wherever this page says <kbd>Ctrl</kbd>.
 | <kbd>Enter</kbd>, in a word | Keep it and go to the next word |
 | <kbd>↑</kbd>, <kbd>↓</kbd> | The word before, the word after |
 
+## Without a mouse
+
+Press an arrow key on a board and a pointer appears. It does everything the mouse does.
+
+| Key | Does |
+| --- | --- |
+| <kbd>←</kbd> <kbd>↑</kbd> <kbd>→</kbd> <kbd>↓</kbd> | Move the pointer |
+| <kbd>Shift</kbd> and an arrow | Move it a little |
+| <kbd>Ctrl</kbd> and an arrow | Go to the next pin, part or strip that way |
+| <kbd>Enter</kbd> | Click: start or end a strip, place a part, flip a switch |
+| <kbd>Enter</kbd>, held, and an arrow | Drag |
+| <kbd>Ctrl</kbd> <kbd>Enter</kbd> | Verify, in a level |
+| <kbd>Esc</kbd> | Put down what you hold, then the pointer |
+
+Moving the mouse puts the pointer away.
+
 ## Editing
 
 | Key | Does |
@@ -49,7 +65,7 @@ On a Mac, <kbd>Cmd</kbd> works wherever this page says <kbd>Ctrl</kbd>.
 | --- | --- |
 | <kbd>Space</kbd> | Play or pause the clock |
 | <kbd>.</kbd> | One tick |
-| <kbd>Enter</kbd> | Verify, in a level |
+| <kbd>Enter</kbd> | Verify, in a level, when the arrow-key pointer is not showing |
 | <kbd>H</kbd> | Hint, in a level |
 
 ## Looking around

@@ -6,6 +6,8 @@ Use **Signal** for one bit or **Ribbon** for up to 64 bits side by side.
 
 Press <kbd>W</kbd>. Drag in any direction or click the two ends of a strip. Press <kbd>Esc</kbd> to cancel.
 
+You can also do it [without a mouse](../interface/keys.md#without-a-mouse): move with the arrow keys and press <kbd>Enter</kbd> at each end.
+
 - End a strip on another wire to join them. If the wires just cross, they stay separate.
 - One input takes one driver. If you need several, use a [shared bus](../parts/buses.md#shared-bus).
 - Lay a gate across signal tape. The flat side reads inputs and the teeth point toward the output. Press <kbd>T</kbd> to flip it.
