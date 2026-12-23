@@ -16,6 +16,8 @@ Everything around the board is a panel. You can move any of them, stack them or 
 
 With tape on, a panel stays until you close it. Without tape, it closes when you click the board. Right-click a title to do all of this from a menu.
 
+Learn always keeps to a side, and Code gets a window of its own when you drop it on the board.
+
 ## What each panel is for
 
 | Panel | Shows |
@@ -33,6 +35,7 @@ With tape on, a panel stays until you close it. Without tape, it closes when you
 | **Debug** | Stops, pinned signals, the gate by gate list and the way into Debug |
 | **Telemetry** | Tick, speed and how busy the board is |
 | **Budget** | Size, pins, speed, power and sign-off |
+| **Learn** | This manual, beside your board. Press <kbd>?</kbd>, or choose **Learn about this** in Inspect, and it opens at whatever you selected |
 
 To change a part, select it on the board and open **Inspect**.
 

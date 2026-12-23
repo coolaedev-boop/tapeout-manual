@@ -78,8 +78,11 @@ ol.key{counter-reset:k;list-style:none;padding:0}ol.key li{counter-increment:k;p
 /* Phones, and the Learn panel beside the board. */
 @media(max-width:760px){
   #shell{grid-template-columns:minmax(0,1fr);position:relative}#open{display:block}
-  .game #top{display:flex;height:42px;padding:0 5px 0 14px}.game .brand{display:none}.game #now{display:block}
+  .game #top{display:flex;height:38px;gap:6px;padding:0 4px 0 10px;border-bottom:1px solid var(--raised)}.game .brand{display:none}
+  .game #now{display:block;font-size:15px;font-weight:600;color:var(--soft)}.game #open{padding:0 10px;background:none;font-size:15px;font-weight:600;color:var(--soft)}.game #open:hover{color:var(--white)}
+  .game #shell{padding:0}.game #nav,.game #main{border-radius:0}
   #nav{display:none;position:absolute;inset:5px;z-index:5}.contents #nav{display:flex}.contents #main{visibility:hidden}
+  .game #nav{inset:0}
   #tree a{min-height:40px;font-size:16px}
   #view{padding:22px 18px 48px}article h1{font-size:29px}article h2{font-size:22px;margin-top:36px}
   body{font-size:16.5px}article h1+p{font-size:18px}

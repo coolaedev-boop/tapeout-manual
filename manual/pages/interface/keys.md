@@ -83,6 +83,7 @@ Moving the mouse puts the pointer away.
 
 | Key | Opens |
 | --- | --- |
+| <kbd>?</kbd> | **Learn**, beside the board, at the part or wire you selected. With nothing selected, at the panel you worked in last, or the mode |
 | <kbd>F2</kbd> | The campaign |
 | <kbd>F3</kbd> | Debug |
 | <kbd>F4</kbd> | Code |
@@ -108,4 +109,4 @@ Moving the mouse puts the pointer away.
 | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>D</kbd> | Move Code to its own window, or back |
 | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>P</kbd> | Every command |
 
-While you type in the editor, board shortcuts are off.
+While you type in the editor, board shortcuts are off. The same goes for **Learn** beside the board. <kbd>Esc</kbd> there gives the keys back to the board.

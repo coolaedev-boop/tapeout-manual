@@ -61,7 +61,7 @@ for (const a of document.querySelectorAll('#nav a, .brand')) a.href = new URL(a.
 let here = key(location.href), seen = new Set(store.get('tapeout-manual-read') || []); const trail = [];
 const dots = () => pages.forEach(a => a.classList.toggle('read', seen.has(a.dataset.url)));
 function show(hash) {
-  const t = hash && document.getElementById(decodeURIComponent(hash)); if (t) t.scrollIntoView(); else $('#main').scrollTop = 0;
+  const t = hash && document.getElementById(decodeURIComponent(hash)); if (t) { t.scrollIntoView(); $('#main').scrollLeft = 0; } else $('#main').scrollTop = 0;
 }
 function wake() { // a page has just arrived
   views.forEach(v => { see.unobserve(v.cv); size.unobserve(v.cv); }); views = [];
