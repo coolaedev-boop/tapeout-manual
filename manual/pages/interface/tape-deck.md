@@ -2,7 +2,7 @@
 
 The tape deck along the bottom runs the board's clock. It also remembers what happened, so you can wind back and look.
 
-:::board counter 230 | A counter. It goes up by one at each tick of the clock, shown here as pale paper with a square wave.
+:::board counter 230 | A counter. It goes up by one at each beat of the **Clock** tape on the left.
 
 ## The keys
 
@@ -31,13 +31,13 @@ If something is wrong, the line above the tape turns red and says what:
 | It says | Means |
 | --- | --- |
 | **Bus clash** | Two parts are driving the same wire with different values |
-| **Short** | A transistor board joins the supply straight to ground |
+| **Short circuit** | A transistor board joins the supply straight to ground |
 
 ## Rewind
 
 Drag the tape between the two reels to the left. The whole board goes back with it: tape, lamps, registers and memory. Drag right to come forward again.
 
-If you flip a switch after winding back, history splits there. The deck marks the spot, and the old future is dropped once you carry on.
+If you flip a switch after winding back, history splits there. The deck puts a gold mark there, and the old future is dropped once you carry on. A coral mark shows where a stop was reached. Point at a mark to read its tick.
 
 The recorder keeps a limited stretch of ticks. At very high speed it cannot keep them all. Turn on **Record every tick** in the speed menu when you need each one.
 

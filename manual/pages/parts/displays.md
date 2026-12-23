@@ -4,7 +4,7 @@ From one digit to a full-color screen.
 
 ## 7-segment
 
-Shows one digit from a four-bit number, 0 to F, with a decimal point.
+Shows a number in hexadecimal, one digit for every four bits.
 
 :::board counter 230 | A 7-segment digit on a counter.
 
@@ -16,7 +16,7 @@ Sixty-four small lamps on one 64-bit bus. Bit 0 is the top left. Each group of e
 
 ## Text screen
 
-Shows the character whose code is on its eight-bit bus. `0x41` is the letter A.
+Its name in Parts is **ASCII CRT**. It shows the character whose code is on its eight-bit bus. `0x41` is the letter A.
 
 :::board rom 230 | A ROM feeds the screen one letter after another.
 

@@ -23,7 +23,7 @@ The holes are joined underneath. Each short column of five is one connection, an
 5. Give it a **Clock can** if it has a clock pin.
 6. Turn on the **Power**.
 
-**Quick build** does the first steps for you. It places the chip with power, a clock and a lamp or switch for each pin.
+**Wire it up** does the first steps for you. It places the chip with power, a clock and a lamp or switch for each pin.
 
 ### If something is wrong
 
@@ -46,7 +46,7 @@ The breadboard you built becomes a circuit board in four steps. The strip at the
 
 ![Laying out a circuit board](../img/pcb.png)
 
-1. **Place.** Set the board's outline and arrange the parts. Thin lines show what still has to be joined. **Auto place** gives you a start.
+1. **Place.** Set the board's outline and arrange the parts. Thin lines show what still has to be joined. **Place parts** gives you a start.
 2. **Route.** Draw copper from pad to pad. There are two layers: front and back. Press **Via** to change sides. **Auto-route** finishes what is left.
 3. **Check.** The rule check finds tracks that touch, come too close or are missing. Click a line in the list to go there.
 4. **Export.** Choose what you want to make.

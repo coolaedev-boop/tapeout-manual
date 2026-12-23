@@ -15,11 +15,11 @@ A gate looks at its inputs and gives one answer. Click the switches in each exam
 
 [MUX](#mux) and [TRI](#tri) choose and connect signals.
 
-The small tables show all four [signals](../basics/signals.md), not only 0 and 1. A floating input counts as unknown.
+The small tables show all four [signals](../basics/signals.md), not only 0 and 1. In these tables a floating input counts as unknown. On the board, gate tape reads loose tape as 0.
 
 ## NOT
 
-Turns a signal around. It is also called an inverter.
+Turns a signal around. It is also called an inverter. Beads mark the output side of every gate that inverts.
 
 :::board not 190
 
@@ -59,7 +59,7 @@ The opposite of AND. Every other gate can be built from NANDs alone, which is wh
 
 ## NOR
 
-The opposite of OR. Two of them, crossed over, make a [memory of one bit](../basics/clocks.md#memory-without-a-clock).
+The opposite of OR. In a real chip two of them, crossed over, make a [memory of one bit](../basics/clocks.md#memory-without-a-clock).
 
 :::board nor 220
 
@@ -83,17 +83,17 @@ The opposite of OR. Two of them, crossed over, make a [memory of one bit](../bas
 
 ## MUX
 
-Chooses one of two signals. The bottom input is the selector: **0 takes the top input, 1 takes the middle one**. Its answer can be a whole bus.
+Chooses one of two signals. The bottom input, **S**, is the selector: **0 takes the top input, 1 takes the middle one**. Its answer can be a whole bus.
 
-:::board mux 260 | Change **Sel** to choose between A and B.
+:::board mux 260 | Change **S** to choose between A and B.
 
 If the selector is X but both inputs are the same, the answer is still known.
 
 ## TRI
 
-Connects or lets go. When the lower input is 1, the top signal goes through. When it is 0, the output is Z, as if the wire had been cut.
+Connects or lets go. The signal at the end of the tape is the enable. When it is 1, every wire the tape crosses goes through. When it is 0, the outputs are Z, as if the wires had been cut.
 
-:::board tri 220 | Turn **En** off and the lamp has nothing driving it.
+:::board tri 220 | Turn **EN** off and the lamp has nothing driving it.
 
 :::truth TRI
 
@@ -101,4 +101,9 @@ Use TRI when several parts share one wire. Turn on exactly one of them at a time
 
 ## Gates for a whole bus
 
-To put a gate on every bit of a bus, set **Width** and use [Wide gates](library.md#wide-gates). For more than two inputs, chain ordinary gates: the output of one AND goes into the next.
+Gate tape reads every wire it crosses, so the length of the strip decides how many inputs it has.
+
+- **AND**, **OR** and **XOR**, and their opposites, turn all those wires into one answer. XOR is 1 when an odd number of them are 1.
+- **NOT**, **BUF**, **TRI** and **REG** work on each wire by itself.
+
+To compare or combine two buses bit by bit, use [Wide gates](library.md#wide-gates).

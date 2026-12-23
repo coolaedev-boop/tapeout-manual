@@ -31,4 +31,4 @@ Opens an empty cell with its rails and pins in place. If you have one unfinished
 
 ## Wire
 
-Silicon uses plain wire instead of tape. Blue-green is a 1, dark is a 0, and red is a short.
+Silicon uses plain wire instead of tape. Green is a 1, blue-grey is a 0, dashed violet is Z, and red is X or a short.

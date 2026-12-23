@@ -30,5 +30,5 @@ You can also write Verilog in the [Code editor](code.md#languages).
 | --- | --- |
 | Verilog | **Export Verilog** on a chip |
 | A circuit board or an FPGA | [Assemble](assemble.md#exports) |
-| A piece of text | [Copy TAPE+](scale.md#share-a-circuit-as-text) |
+| A piece of text | [Copy as TAPE+](scale.md#share-a-circuit-as-text) |
 | Another player | The `.tapeout` file itself. See [Files](../reference/files.md) |

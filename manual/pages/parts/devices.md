@@ -9,15 +9,16 @@ Devices connect a circuit to something outside it: your keyboard, the time, a ne
 
 | Device | What it gives you |
 | --- | --- |
-| **Keyboard** | One bit per key, up to 60 keys. **Press** stays 1 while you hold a key. **Pulse** is 1 for one tick. Choose **Capture keys** so the board gets them and shortcuts do not. <kbd>Esc</kbd> gives them back |
-| **Timer** | A pulse every 1 to 60,000 milliseconds. **VSync** gives 60 a second, for moving pictures |
+| **Keyboard** | One bit per key, up to 60 keys. **Press** stays 1 while you hold a key. **Pulse** is 1 for one tick. Choose **Use my keys** in Inspect so the board gets them and shortcuts do not. <kbd>Esc</kbd> gives them back |
+| **Timer** | Changes every 1 to 60,000 milliseconds |
+| **VSync** | Beats 60 times a second, for moving pictures |
 | **Pointer display** | A screen that also reports where the mouse is and whether it is pressed |
 | **Clock divider** | A slower clock. It stays on for a number of ticks and off for the same number, from 1 to 8192 |
-| **Random** | A new random bit each time its input goes from 0 to 1. It always starts the same way, so a run can be repeated |
+| **Random** | New random bits each time its clock input goes from 0 to 1. It always starts the same way, so a run can be repeated |
 
 :::board divider 230 | A divider makes a slower clock from a fast one.
 
-:::board random 230 | Four random sources side by side make a random digit.
+:::board random 230 | The **Random** blueprint gives a new digit at every beat of its clock.
 
 ## Watching
 
@@ -28,7 +29,7 @@ Devices connect a circuit to something outside it: your keyboard, the time, a ne
 
 ## Storage
 
-**VMem block** is a memory that works the way it does in Virtual Circuit Board. Its address and data are changed by toggling, one bit at a time. Use it when you bring a board over or want to follow a design made for that game. For anything new, a [RAM](memory.md#ram) is simpler.
+**VMem** is a memory that works the way it does in Virtual Circuit Board. Its address and data are changed by toggling, one bit at a time. Use it when you bring a board over or want to follow a design made for that game. For anything new, a [RAM](memory.md#ram) is simpler.
 
 To keep something after you close the game, open **Memory → What it starts with** and choose **Start with what’s in it now**. The contents are then saved in the board.
 
@@ -37,7 +38,7 @@ To keep something after you close the game, open **Memory → What it starts wit
 | Device | What it does |
 | --- | --- |
 | **Wi-Fi** | Asks for a web page and gives you the bytes one by one |
-| **Wi-Fi, buffered** | The same, but it puts the whole answer into a memory for you |
+| **Wi-Fi buffered** | The same, but it puts the whole answer into a memory for you |
 | **Ethernet** | A network card for a computer you built. It sends and receives packets through command and status registers |
 
 Ethernet gives your machine a small private network with an address of its own. It can call out to the internet but nothing outside can call in. **Local only** keeps every packet on your computer.
@@ -46,7 +47,7 @@ Ethernet gives your machine a small private network with an address of its own. 
 
 | Device | What it does |
 | --- | --- |
-| **Bluetooth LE** | Reads one value from a nearby gadget |
+| **Bluetooth read** | Reads one value from a nearby gadget |
 | **Bluetooth sensor** | Stays connected and always holds the newest reading in 32 bits |
 | **Bluetooth radio** | Connect, read, write and subscribe, under your circuit's control |
 

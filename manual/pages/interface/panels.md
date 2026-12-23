@@ -33,9 +33,8 @@ With tape on, a panel stays until you close it. Without tape, it closes when you
 | **Debug** | Stops, pinned signals, the gate by gate list and the way into Debug |
 | **Telemetry** | Tick, speed and how busy the board is |
 | **Budget** | Size, pins, speed, power and sign-off |
-| **Learn** | This manual, beside your board |
 
-The list is short on purpose. **A tool lives where its thing lives:** to change something, touch it on the board, or select it and look in Inspect. Only things that cover the whole board get a panel.
+To change a part, select it on the board and open **Inspect**.
 
 ## Layouts
 
@@ -49,7 +48,8 @@ A layout is a saved arrangement of panels. Choose one from the menu at the top r
 | **Debugger** | Hunting for a fault. Long signal charts |
 | **Chip maker** | Size, speed and power |
 | **Desk** | Assemble |
+| **Just the board** | Hiding every panel. <kbd>Tab</kbd> does the same |
 
-Move things as you like, then choose **Save this layout** to keep your version under a name. **Put it back** restores the original.
+Move things as you like, then choose **Save this one** to keep your version under a name. **Put Builder back**, or whichever layout you are in, restores the original.
 
 A level always opens in Builder so that its instructions match the screen. Your own layout returns when you go back to the sandbox.

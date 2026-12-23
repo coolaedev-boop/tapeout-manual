@@ -1,13 +1,13 @@
 # The toolbar
 
-The toolbar runs along the top and shows the tools for the mode you are in. There are no tabs. If a button is grey, hold the pointer over it to see why.
+The toolbar changes with the mode. Hover over a grey button to see why it’s unavailable.
 
 ## The four main tools
 
 | Tool | Key | What it does |
 | --- | --- | --- |
 | **Select** | <kbd>V</kbd> | Pick, move and box-select parts. Flip switches |
-| **Lay tape** | <kbd>W</kbd> | Join two pins. Drag between them, or click one and then the other |
+| **Lay tape** | <kbd>W</kbd> | Drag a strip in any direction, or click its two ends |
 | **Probe** | <kbd>P</kbd> | Click a pin or tape to follow its signal in the Signals panel |
 | **Cut** | <kbd>X</kbd> | Click a strip or part to remove it |
 
@@ -23,7 +23,7 @@ In Silicon, **Lay tape** becomes **Wire**, because transistors are joined with p
 | **Make** | **Make chip** packs the selection. **Duplicate** copies it. **Stamp** makes rows of copies |
 | **Arrange** | Rotate, Mirror, Tidy up, Align, Copy, Paste, Delete |
 | **Find** | **Quick place** finds any part by name |
-| **View** | Values on tape, Map, light or dark board, zoom |
+| **View** | Values, Map, pale or dark board, zoom |
 
 ### In your hand
 
@@ -31,7 +31,7 @@ Set the color and width **before** you place something and it arrives ready. Shi
 
 ### The strip at the right end
 
-When there is one main thing to do next, it is a strip of tape at the right end: **Verify** in a level, **Grade** in a challenge, **Exit debug**, or **Tape it out**. The sandbox has none.
+When there is one main thing to do next, it is a strip of tape at the right end: **Verify** in a level, **Grade challenge** in a challenge, **Exit debug**, or **Tape it out**. The sandbox has none.
 
 ## Groups that come and go
 
@@ -40,8 +40,8 @@ One extra group appears when it is useful, and leaves again:
 | When | Group |
 | --- | --- |
 | You select a memory | **Edit**, **Load file**, **Save file** |
-| You select a screen | **Bigger**, **Match widths** |
-| The board is a computer | **Boot**, **Save disk**, **Type into it** |
+| You select a screen | **Bigger**, **Edit** |
+| The board is a computer | **Boot**, **Save disk**, and **Bigger** if it has a screen |
 | The board came from Virtual Circuit Board | **Original**, **Tape** |
 
 ## In the other modes
@@ -55,4 +55,4 @@ One extra group appears when it is useful, and leaves again:
 
 ## Make it yours
 
-Click the gear at the right end. Drag groups to reorder them, press **✕** to remove one, and add others from the shelf. **Reset** brings the original back. Each mode remembers its own arrangement.
+Click the gear at the right end. Drag groups to reorder them, press **✕** to remove one, and add others from the shelf. **Put it back** restores the original. You can also choose **Small tools**, **Words only** or **Icons and words**. Each mode remembers its own arrangement.

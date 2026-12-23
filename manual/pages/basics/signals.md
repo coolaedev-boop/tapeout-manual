@@ -14,8 +14,7 @@ Turn on **Values** in the View group to print the letter on every strip.
 ## Why a wire is X
 
 - **Two outputs disagree.** One says 0, the other says 1. The deck shows **Bus clash**.
-- **An input has nothing on it.** Gates treat a floating input as unknown.
-- **A loop cannot settle.** A gate that feeds back into itself may have no steady answer.
+- **A pin has nothing on it.** A chip or a memory treats an empty pin as unknown. Loose tape is different: gates read it as 0.
 - **The clock is too fast.** On a board with a chip spec, a register that gets its answer too late stores X.
 
 Select the wire and choose **Why?** to be taken to the cause.

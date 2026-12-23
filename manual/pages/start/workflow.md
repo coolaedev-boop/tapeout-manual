@@ -1,6 +1,6 @@
 # From idea to chip
 
-Every design in Tapeout can go through the same six steps. You can stop at any of them. Most boards never leave step three, and that is fine.
+The first three steps give you a reusable chip. If you want to check how fast it can run or put it on a breadboard, continue with step four.
 
 ## 1. Build it
 
@@ -20,7 +20,7 @@ Select the working part and press <kbd>Ctrl</kbd> <kbd>E</kbd>. Wires that cross
 
 :::board halfchip 250 | The half adder from the first page, packed into a chip. It behaves the same.
 
-This is the heart of the game: **build, test, pack, repeat**. A half adder becomes a full adder, then a four-bit adder, then an ALU, then a processor.
+Two half adders and an OR gate make a full adder. Chain four full adders to add four-bit numbers.
 
 ## 4. Give it a size and a speed
 
@@ -30,7 +30,7 @@ If it is too slow, split long chains of gates with registers. [Make a real chip]
 
 ## 5. Sign off and tape out
 
-**Sign-off** runs every check: does it work, does it fit, is it fast enough, does it stay cool. When they all pass, **Tape it out** makes a finished chip.
+**Run Sign-Off** checks the circuit, size, timing, power and yield. When they all pass, **Tape it out** makes a finished chip.
 
 A taped-out chip is fixed. If you change the design later, tape it out again to make the next revision. The old one keeps working where you used it.
 

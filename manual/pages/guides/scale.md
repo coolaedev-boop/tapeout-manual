@@ -4,13 +4,13 @@ Some boards hold hundreds of thousands of gates. These tools keep them manageabl
 
 ## Make many at once
 
-Select a part and choose **Stamp**. Set the count, the direction and the wires in your hand, then click the board. Pull the end of the row for more copies.
+Select a part and choose **Stamp**. In Inspect, choose how many copies to make, whether they go down or across and how to connect them. Click **Stamp** to place the copies.
 
 | Wires | Result | Use it for |
 | --- | --- | --- |
-| **One each** | Separate copies | Four processor cores |
-| **Chain** | Each copy's output goes to the next one's input | An adder, a shift register |
-| **Shared out** | One bus is shared out, one bit to each copy, and the answers are joined again | An eight-bit register from a one-bit one |
+| **Apart** | Separate copies | Four processor cores |
+| **In a chain** | Each copy's output goes to the next one's input | An adder, a shift register |
+| **Share wires** | One bus is shared out, one bit to each copy, and the answers are joined again | An eight-bit register from a one-bit one |
 
 ### Many parts at once
 
@@ -26,10 +26,10 @@ Drag a box over several parts and Inspect offers what you can do to all of them:
 
 ## Keep it tidy
 
-- **Tidy up** lines up what you selected.
-- **Align** has edges, centers and equal spacing.
+- **Tidy up** spaces three or more parts evenly.
+- **Align** lines up two or more parts.
 - **Mirror** and **Rotate** help two chips face each other.
-- Draw a **Section note** around each part of the design and name it.
+- Draw a **Section Note** around each part of the design and name it.
 
 None of these changes how the circuit works, and the clock keeps its place.
 
@@ -48,7 +48,7 @@ None of these changes how the circuit works, and the clock keeps its place.
 
 ## Share a circuit as text
 
-Select some parts and choose **Copy TAPE+** in Inspect. You get a piece of text that starts with `TAPE+`. Anyone can paste it with **Import TAPE+** and see the circuit under their pointer before placing it.
+Select some parts and choose **Copy as TAPE+** in the project menu. You get a piece of text that starts with `TAPE+`. To use one, click an empty spot on the board, open **TAPE+ text** in Inspect, paste it and choose **Place it**. You see the circuit under your pointer before you place it.
 
 ## See what is slow
 

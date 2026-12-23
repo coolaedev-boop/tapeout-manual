@@ -6,11 +6,11 @@ A gate forgets its inputs as soon as they change. To remember something, a circu
 
 The clock is a signal that goes 0, 1, 0, 1. The moment it goes from 0 to 1 is called a **tick**, or an edge. Every register looks at its input at that moment and holds what it saw until the next one.
 
-A board has one clock, and it reaches every register by itself. You do not wire it. The [tape deck](../interface/tape-deck.md) runs it.
+A board has one clock, and the [tape deck](../interface/tape-deck.md) runs it. A register with nothing on its clock end follows it by itself. To slow the clock down or see it, lay **Clock** tape. It draws its own wave.
 
 ## A flip-flop stores one bit
 
-:::board dff 250 | **Q** follows **D**, but only when the clock ticks. The pale strip stands for the board's clock, which has no wire in the game.
+:::board dff 250 | **Q** follows **D**, but only when the clock ticks. The pale strip is **Clock** tape.
 
 Between ticks, D can change as often as it likes. Q does not move. That is what lets a big circuit settle before anyone reads the answer.
 
@@ -22,8 +22,8 @@ At a tick, every register reads first and then they all change at once. This is 
 
 | Part | Holds | Good for |
 | --- | --- | --- |
-| [DFF](../parts/memory.md#dff) | One bit | A flag, one stage of a counter |
-| Register | One number | The result of a sum |
+| [REG](../parts/memory.md#dff), across one wire | One bit | A flag, one stage of a counter |
+| REG, across several wires | One number | The result of a sum |
 | [Register file](../parts/memory.md#register-file) | A few numbers | A processor's registers |
 | [RAM](../parts/memory.md#ram) | Many numbers | Data |
 | [ROM](../parts/memory.md#rom) | Many numbers that do not change | A program |
@@ -42,8 +42,8 @@ Flip-flops hold 0 when a board starts. **Reset** on the tape deck takes every re
 
 ## Memory without a clock
 
-Gates that feed back into themselves can hold a bit too. This is a latch, and it is how the insides of a flip-flop work.
+In a real chip, two gates that feed each other can hold a bit. This is a latch, and it is how the insides of a flip-flop work.
 
-:::board bit 260 | Turn **Set** on and off again. The lamp stays on until you use **Rst**.
+Tapeout does not run a loop of gates. It says **That makes a feedback loop. Add a flip-flop first.** With a flip-flop in the loop, the same idea works:
 
-A loop that has no stable answer shows X. If a loop surprises you, put a flip-flop in it.
+:::board bit 260 | Turn **Set** on, wait for a tick and turn it off. The lamp stays on until you use **Rst**.

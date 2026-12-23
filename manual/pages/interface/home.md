@@ -1,6 +1,6 @@
 # Home, Projects, Options
 
-These screens sit around the board. Everything you make stays on your own computer.
+Choose **Sandbox** on Home to open Projects. Tapeout saves your boards on this computer.
 
 ![The Home screen](../img/home.png)
 
@@ -13,32 +13,34 @@ Continue your last board, carry on with the campaign, or start something new. Th
 | Section | Holds |
 | --- | --- |
 | **My projects** | Your boards. Each card shows the real board |
-| **My chips** | Every chip you packed, ready to place |
+| **My chips** | Every chip you packed, as a blueprint ready to place. Chips you taped out are below them |
 | **Examples** | Small finished boards to take apart |
 | **Labs** | Guided boards about speed, power, memory and graphics |
 | **Computers** | Complete processors and games |
 | **Imports** | Boards converted from other tools |
 
-Right-click a project to rename it, copy it or show its file.
+Open the **…** menu on a saved project to rename it, duplicate it or show it in its folder.
 
-Most boards open at once. A very big one shows its name and a strip of tape that is laid as the work gets done. **Cancel** takes you back.
+When a large board loads, the strip under its name shows progress. Choose **Cancel** to go back.
 
 ## Learn
 
-This manual. It opens in the same window, and your board waits where you left it.
+**Learn** opens this manual inside the game, from Home or from the top bar of any page. It works offline and remembers the pages you have opened.
+
+**Try it in the sandbox** opens an example as a real board. Your own board waits behind it. **Return** in the top bar brings it back as you left it.
 
 ## Options
 
 | Section | What you can change |
 | --- | --- |
-| **Display** | Light or dark board, interface size from 85% to 130%, full screen, full or quiet tape color |
-| **Accessibility** | Colorblind palette, **Reduce motion**, Bobbin, signal pulses, and **Spec only**, which hides the story and shows only what a circuit must do |
+| **Display** | Pale or dark board, interface scale from 85% to 130%, fullscreen, and **Tape color** Full or Quiet |
+| **Accessibility** | Colorblind palette, **Reduce motion**, **Moving signals**, **Spec only**, which hides the lesson prompts, and how much you see of **Bobbin** |
 | **Audio** | Sound effects and their volume |
-| **Workbench** | Words under the tools, panels that close by themselves, the stats line, the map, and resetting layouts |
+| **Workbench** | Words under the tools, panels that close by themselves, Keep Parts open, the statistics line and the map. **Reset all layouts** puts every panel and tool back |
 | **Controls** | The list of keys |
 | **Advanced** | Tools for developers |
 | **About** | Version and licenses |
 
 Changes apply at once and are saved.
 
-**Reduce motion** stops everything that slides, swings or shakes. Screens change in one cut, and the reels stand still. Signals, lamps and loading strips still change, because they tell you something. It is on from the start if your computer already asks for less motion.
+Turn on **Reduce motion** to skip transitions. Signals, lamps and loading progress still update.

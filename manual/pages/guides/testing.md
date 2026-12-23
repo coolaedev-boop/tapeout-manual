@@ -36,6 +36,9 @@ The answer depends on what came before, so a table is not enough. Set the inputs
 
 ## In a level
 
-**Verify** runs the level's own test. When it fails you get the first case that went wrong, with the switches already set to it. The **Result** panel shows what was expected beside what came out.
+**Verify** runs the level's own test. When it fails, the rows are tried on your board and it stops at the first one that is wrong, with the switches already set to it. **Test bench** opens on that row: `1 → 0` means your lamp gave 1 and should give 0. The lamp has a cross on the board too.
+
+- **Apply this row** sets the switches to it again after you have tried something else.
+- **Trace** opens Debug and shows how the wrong value got there.
 
 Transistor levels are tested with all four signals on each input, so a cell must behave well when it is given X or Z.

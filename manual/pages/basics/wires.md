@@ -1,14 +1,16 @@
 # Wires and buses
 
-A strip of tape joins one pin to another. It carries one bit, or up to 64 side by side.
+Use **Signal** for one bit or **Ribbon** for up to 64 bits side by side.
 
 ## Lay a strip
 
-Press <kbd>W</kbd>. Drag from one pin to another, or click both. The direction does not matter. Press <kbd>Esc</kbd> to give up halfway.
+Press <kbd>W</kbd>. Drag in any direction or click the two ends of a strip. Press <kbd>Esc</kbd> to cancel.
 
-- One output can feed as many inputs as you like. Start a new strip from the same pin.
+- End a strip on another wire to join them. If the wires just cross, they stay separate.
 - One input takes one driver. If you need several, use a [shared bus](../parts/buses.md#shared-bus).
-- Move a part and its tape follows.
+- Lay a gate across signal tape. The flat side reads inputs and the teeth point toward the output. Press <kbd>T</kbd> to flip it.
+
+**Glow** lights when the signal is high. **Ticker** shows recent values, newest first. **Clock** follows the tape deck and draws its own waveform. **Power** supplies a steady 1. **Wireless** connects strips on the same channel. Gates read loose tape as 0.
 
 ## Color
 

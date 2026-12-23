@@ -20,7 +20,7 @@ Double-click a chip. The path at the top of the window grows by one name, and yo
 
 All copies of a chip share one design. Change it once and every copy changes. The Browser shows how many there are, such as `shared ×4`.
 
-To change only one, select it and choose **Make this copy unique** in Inspect. It gets a design of its own.
+To change only one, select it and choose **Own copy** in Inspect. It gets a design of its own.
 
 ## Good habits
 

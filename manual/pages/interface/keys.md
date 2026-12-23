@@ -10,6 +10,8 @@ On a Mac, <kbd>Cmd</kbd> works wherever this page says <kbd>Ctrl</kbd>.
 | <kbd>W</kbd> | Lay tape |
 | <kbd>P</kbd> | Probe |
 | <kbd>X</kbd> | Cut |
+| <kbd>T</kbd> | Flip the output side of gate tape |
+| <kbd>N</kbd> | Toggle AND/NAND, OR/NOR or XOR/XNOR |
 | <kbd>Delete</kbd> or <kbd>Backspace</kbd> | Remove what is selected |
 | <kbd>Esc</kbd> | Close or cancel one thing |
 
@@ -18,7 +20,7 @@ On a Mac, <kbd>Cmd</kbd> works wherever this page says <kbd>Ctrl</kbd>.
 | Key | Does |
 | --- | --- |
 | <kbd>/</kbd> or <kbd>Ctrl</kbd> <kbd>K</kbd> | Quick place. Type a name and press <kbd>Enter</kbd> |
-| <kbd>1</kbd> to <kbd>9</kbd> | Quick bar: Switch, LED, NOT, AND, OR, XOR, MUX, DFF, Net tunnel. Hover a tile and press a number to change it |
+| <kbd>1</kbd> to <kbd>9</kbd> | By default, Switch, Glow, NOT, AND, OR, XOR, Ribbon, REG and Wireless. Hover over a part and press a number to assign it |
 | <kbd>Ctrl</kbd> <kbd>Space</kbd> | Show or hide Parts |
 
 ## Memory
@@ -57,8 +59,8 @@ On a Mac, <kbd>Cmd</kbd> works wherever this page says <kbd>Ctrl</kbd>.
 | <kbd>F</kbd> | Fit the whole board |
 | <kbd>M</kbd> | Map |
 | <kbd>Tab</kbd> | Just the board |
-| <kbd>?</kbd> | This manual, beside the board |
-| <kbd>Alt</kbd>, held | Show a letter on every button |
+| <kbd>Alt</kbd>, held | Show the key of every tool |
+| <kbd>Shift</kbd> <kbd>F10</kbd> | The menu of a panel, for moving it without the mouse |
 | <kbd>Ctrl</kbd> <kbd>F1</kbd> | Small bars or full bars |
 
 ## Going places
@@ -70,6 +72,7 @@ On a Mac, <kbd>Cmd</kbd> works wherever this page says <kbd>Ctrl</kbd>.
 | <kbd>F4</kbd> | Code |
 | <kbd>F5</kbd> | Transistors inside the selected gate |
 | <kbd>F6</kbd> | The stats line |
+| <kbd>F7</kbd> | Profiler |
 | <kbd>F11</kbd> | Full screen |
 
 ## In the Code editor

@@ -1,18 +1,21 @@
 # All parts
 
-Everything you can place, by the section it has in the **Parts** tray. Press <kbd>/</kbd> on a board to find any of them by name.
+Everything you can place, by the section it has in the **Parts** tray. **Favorites** comes first and holds the parts you use most. Press <kbd>/</kbd> on a board to find any of them by name.
 
 ## Logic
 
 | Section | Parts | Page |
 | --- | --- | --- |
-| **Tape** | Signal, bus, wireless and note tape | [Wires and buses](../basics/wires.md) |
-| **Controls** | Switch, LED, DIP switch, bus display, toggle | [Switches and lamps](io.md) |
-| **Gates** | NOT, BUF, AND, NAND, OR, NOR, XOR, XNOR, TRI, MUX | [Gates](gates.md) |
-| **Buses** | Split, merge, shared bus, net tunnel, wireless | [Buses and tunnels](buses.md) |
-| **Memory** | DFF, register file, RAM, ROM, large memories | [Memory](memory.md) |
+| **Tape** | Signal, Ribbon, Wireless, Power, Clock, Glow and Ticker | [Wires and buses](../basics/wires.md) |
+| **Buses** | Net tunnel, Shared bus | [Buses and tunnels](buses.md) |
+| **Gates** | AND, OR, XOR, NAND, NOR, XNOR, NOT, BUF, TRI, REG and Build cell | [Gates](gates.md) |
+| **Controls** | Switch, Output, Push button, Number, Battery, DIP switch and Bus display | [Switches and lamps](io.md) |
+| **Boxes** | Width, Split, Merge and MUX | [Buses and tunnels](buses.md) |
+| **Memory** | Register file, RAM, ROM and custom sizes | [Memory](memory.md) |
 | **Displays** | 7-segment, 8 × 8 matrix, text screen, framebuffer | [Displays](displays.md) |
 | **Devices** | Keyboard, timer, network, Bluetooth, sound and more | [Devices](devices.md) |
+| **Blueprints** | Adders, counter, memory, toggle, clock divider and random generator | [Chips inside chips](../basics/chips.md) |
+| **Labels** | Section Note | [Section note](displays.md#section-note) |
 | **Chip library** | Adder, ALU, RAM bank, bus adapter, rows of one chip | [Ready-made chips](library.md) |
 | **My chips** | Everything you made | [Chips inside chips](../basics/chips.md) |
 
@@ -25,11 +28,11 @@ Everything you can place, by the section it has in the **Parts** tray. Press <kb
 
 ## Reading a part
 
-- The **flat side** is where signals go in, and the **toothed side** is where the answer comes out.
-- **Tape** is a simple gate. A **box** holds many gates or remembers something. **Blueprint paper** is a chip you made.
+- On gate tape, signals go in at the **flat side** and the answer comes out at the side with **teeth** or **beads**. Beads mean the answer is inverted.
+- **Tape** is a wire or a simple gate. A **box** holds many gates or remembers something. **Blueprint paper** is a chip you made.
 - A pin's width is printed beside it when it is more than one bit.
-- Select any part and look at **Inspect** for its pins, its settings and a link to its page here.
+- Select any part and look at **Inspect** for its pins and settings.
 
 ## Width
 
-Most parts can handle 1 to 64 bits at once. Set **Width** in the toolbar before placing one, or in Inspect afterward. A wide gate works on each bit by itself.
+Ribbons, controls, displays and buses can handle up to 64 bits at once. Set the width in the toolbar before placing one, or in Inspect afterward. Gate tape has no width. It reads every wire it crosses.

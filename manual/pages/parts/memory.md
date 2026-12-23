@@ -1,10 +1,12 @@
 # Memory
 
-These parts remember. All of them store on the board's clock, which reaches them without a wire. [Clocks and memory](../basics/clocks.md) explains how.
+These parts remember. All of them store when the board's clock ticks. Leave the clock end free and it reaches them without a wire. [Clocks and memory](../basics/clocks.md) explains how.
 
-## DFF
+## REG { #dff }
 
-A flip-flop. At each tick it copies D to Q and holds it. Set its width to store a whole number, which makes it a register.
+A flip-flop on tape. At each tick it copies the signal on its flat side to the other side and holds it. Lay it across several wires to store a whole number. That is a register.
+
+Leave its end free to use the board's clock, or put another signal there to use that instead.
 
 :::board dff 250 | Change **D**, then wait for the tick.
 
@@ -37,7 +39,7 @@ One address bit more means twice the memory: 8 bits reach 256 words and 16 bits 
 
 Like RAM, but the circuit cannot change it. You fill it before you run, usually with a program.
 
-:::board rom 230 | Step through eight stored numbers.
+:::board rom 230 | A counter steps through the words. They are letters: `HELLO, TAPEOUT`.
 
 ## See and change what is inside
 

@@ -21,7 +21,7 @@ It can read `.vcb` and `.v` files as well. [Bring in other designs](../guides/im
 | macOS | `~/Library/Application Support/Tapeout` |
 | Linux | `~/.local/share/Tapeout` |
 
-Right-click a project and choose **Show file** to get there.
+Open the **…** menu on a project and choose **Show in folder** to get there.
 
 Finished levels, saved chips and options are written by themselves. Boards are saved when you press <kbd>Ctrl</kbd> <kbd>S</kbd>.
 

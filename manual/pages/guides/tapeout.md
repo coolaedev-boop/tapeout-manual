@@ -38,11 +38,11 @@ If the clock is faster than that, registers store X because the answer had not a
 
 Three ways to fix it:
 
-1. **Slow the clock.** Choose **Clock at Fmax**.
+1. **Slow the clock.** Choose **Use fastest**.
 2. **Cut the path.** Put a register in the middle. This is called pipelining. The answer comes a tick later but the clock can run much faster.
 3. **Shorten the path.** Use a quicker adder, or a smaller process.
 
-**Show on board** draws the slowest path. The labs **Overclocking** and **Pipelining** show the same circuit before and after.
+**Slow path** draws it on the board. The labs **Overclocking** and **Pipelining** show the same circuit before and after.
 
 ## Too hot?
 
@@ -54,7 +54,7 @@ If one part runs on a different clock, signals between them can arrive at a bad 
 
 ## Sign off
 
-**Run sign-off** checks everything together:
+**Run Sign-Off** checks everything together:
 
 | Check | Passes when |
 | --- | --- |

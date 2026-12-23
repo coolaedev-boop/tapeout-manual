@@ -19,7 +19,7 @@
 | **Fmax** | The fastest clock a design can keep up with |
 | **FPGA** | A real chip that can be told to become any circuit |
 | **Hexadecimal** | Counting in sixteens, with the digits 0 to 9 and A to F |
-| **Latch** | Two gates that hold a bit without a clock |
+| **Latch** | Two gates that hold a bit without a clock. Tapeout asks for a flip-flop in the loop |
 | **Net** | Everything joined by the same wire |
 | **Netlist** | A list of parts and what they connect to |
 | **Par** | The gate count or depth to match in a level |

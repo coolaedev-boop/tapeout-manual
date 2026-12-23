@@ -7,7 +7,8 @@
 | A lamp is hatched | Its signal is X | Select it and choose **Why X?** |
 | A lamp is a dashed ring | Nothing is driving it | Look for a missing strip, or a TRI that is off |
 | **Bus clash** | Two outputs disagree on one wire | Turn on only one TRI at a time |
-| **Short** | A transistor board joins supply to ground | Follow the red path |
+| **Short circuit** | A transistor board joins supply to ground | Follow the red path |
+| **That makes a feedback loop** | Gates feed back into themselves | Put a **REG** in the loop |
 | Tape will not connect | The widths are different | Use a [bus adapter](../parts/library.md#bus-adapter), Split or Merge |
 | The clock keys are grey | Nothing on this board uses a clock | Nothing is wrong |
 | A button is grey | It does not apply right now | Hold the pointer over it to see why |
@@ -33,7 +34,7 @@
 | You see | Do this |
 | --- | --- |
 | The board runs slower than the number you set | That number is a target. Close **Signals** recordings you do not need, or set **Max** |
-| The window feels slow on a huge board | Zoom in, and turn off **Values** in the toolbar and **Signal pulses** in Options |
+| The window feels slow on a huge board | Zoom in, and turn off **Values** in the toolbar and **Moving signals** in Options |
 
 ## The window
 
@@ -41,8 +42,8 @@
 | --- | --- |
 | A panel has vanished | Click **＋** in the panel bar |
 | Everything has vanished except the board | Press <kbd>Tab</kbd> |
-| The layout is a mess | Open the layout menu and choose **Put it back** |
-| Text is too small | **Options → Display → Interface size** |
+| The layout is a mess | Open the layout menu and choose **Put Builder back** |
+| Text is too small | **Options → Display → Interface scale** |
 | The movement bothers you | **Options → Accessibility → Reduce motion** |
 
 ## Still stuck

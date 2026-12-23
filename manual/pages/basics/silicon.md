@@ -23,7 +23,7 @@ NAND takes four transistors. AND takes six, because it is a NAND followed by an 
 
 ## Look inside a gate
 
-Select a NOT, NAND or NOR and press <kbd>F5</kbd>, or double-click it. You see its transistors with the values they have right now. A **LIVE MIRROR** tag reminds you that you are looking, not editing.
+Select a NOT, NAND or NOR and press <kbd>F5</kbd>, or double-click it. You see its transistors with the values they have right now. A yellow **Live mirror, read only** tag reminds you that you are looking, not editing. **Back to gate** or <kbd>Esc</kbd> takes you back.
 
 ## Build your own
 

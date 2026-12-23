@@ -7,7 +7,7 @@ const tell = m => { if (native) native.postMessage(JSON.stringify(m)); else if (
 document.documentElement.classList.toggle('game', game);
 const store = { get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private window */ } } };
 const calm = matchMedia('(prefers-reduced-motion: reduce)'), set = { still: calm.matches, look: 'pcb' };
-calm.addEventListener('change', e => { set.still = e.matches; });
+calm.addEventListener('change', e => { set.still = set.requested || e.matches; });
 // The two moves of this page, learn-turn and find in docs/ui-motion.md. Nothing waits for them.
 const move = (el, from, to, ms) => { if (!set.still) el.animate([from, to], { duration: ms, easing: 'cubic-bezier(.12,.7,.3,1)' }); };
 
@@ -79,7 +79,7 @@ async function go(url, how) {
     // Links inside a page are written from where that page lives.
     const from = new URL(k, root); doc.querySelectorAll('#view a[href], #view img[src]').forEach(e => { const n = e.tagName === 'IMG' ? 'src' : 'href'; e.setAttribute(n, new URL(e.getAttribute(n), from).href); });
     $('#view').replaceChildren(...doc.querySelector('#view').childNodes); $('#toc').replaceChildren(...doc.querySelector('#toc').childNodes); document.title = doc.title; wake(); $('#main').focus({ preventScroll: true });
-    const side = how === 'back' ? -1 : 1; move($('#view'), { transform: `translateX(${70 * side}px)` }, { transform: 'none' }, 160); move($('#toc'), { transform: `translateX(${30 * side}px)` }, { transform: 'none' }, 160);
+    const side = how === 'back' ? -1 : 1; move($('#view'), { transform: `translateX(${70 * side}px)` }, { transform: 'none' }, 170); move($('#toc'), { transform: `translateX(${30 * side}px)` }, { transform: 'none' }, 170);
   }
   if (how !== 'pop' && !game) try { if (window === top) history.pushState(null, '', to.href); else history.replaceState(null, '', '#' + slug(k)); } catch { /* the frame keeps its address */ }
   show(hash);
@@ -106,18 +106,18 @@ function find(text) {
   return MANUAL_SEARCH.map(([url, page, head, body, also = '']) => { const p = page.toLowerCase(), h = head.toLowerCase(), b = body.toLowerCase(); let n = 0; for (const w of words) { const s = (h === w ? 60 : h.split(/\W+/).includes(w) ? 30 : h.includes(w) ? 14 : 0) + (also.split(' ').includes(w) ? 20 : also.includes(w) ? 6 : 0) + (p.includes(w) ? 8 : 0) + (new RegExp('\\b' + w.replace(/\W/g, '\\$&')).test(b) ? 5 : b.includes(w) ? 2 : 0); if (!s) return null; n += s; } if (h.includes(text.toLowerCase()) || also.includes(text.trim().toLowerCase())) n += 20; return { url, page, head, body, n }; }).filter(Boolean).sort((a, b) => b.n - a.n).slice(0, 20);
 }
 function hits() {
-  const text = q.value.trim(), box = $('#hits'), on = !!text; if (on && box.hidden) move(box, { clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0)' }, 120); $('#tree').hidden = on; box.hidden = !on; if (!on) return; const l = find(text), words = text.toLowerCase().split(/\s+/), mark = t => esc(t).replace(new RegExp('(' + words.map(w => esc(w).replace(/[^\w&#;]/g, '\\$&')).join('|') + ')', 'gi'), '<mark>$1</mark>');
+  const text = q.value.trim(), box = $('#hits'), on = !!text; if (on && box.hidden) move(box, { clipPath: 'inset(0 0 100% 0)' }, { clipPath: 'inset(0)' }, 130); $('#tree').hidden = on; box.hidden = !on; if (!on) return; const l = find(text), words = text.toLowerCase().split(/\s+/), mark = t => esc(t).replace(new RegExp('(' + words.map(w => esc(w).replace(/[^\w&#;]/g, '\\$&')).join('|') + ')', 'gi'), '<mark>$1</mark>');
   box.innerHTML = l.length ? l.map(r => { const i = Math.max(0, r.body.toLowerCase().indexOf(words[0]) - 30), s = i ? r.body.indexOf(' ', i) + 1 : 0; return `<a href="${new URL(r.url, root).href}"><b>${mark(r.head || r.page)}</b>${r.head && r.head !== r.page ? esc(r.page) + '. ' : ''}${mark(r.body.length > s + 90 ? r.body.slice(s, s + 90).replace(/\s+\S*$/, '') : r.body.slice(s))}</a>`; }).join('') : '<p>Nothing matches. Try a part name, such as MUX, or a word from the screen.</p>';
 }
 q.addEventListener('input', hits); q.addEventListener('search', hits);
 q.addEventListener('keydown', e => { if (e.key === 'Enter') { $('#hits a')?.click(); } else if (e.key === 'ArrowDown') { e.preventDefault(); $('#hits a')?.focus(); } else if (e.key === 'Escape' && q.value) { e.stopPropagation(); q.value = ''; hits(); } });
 $('#hits').addEventListener('keydown', e => { const d = { ArrowDown: 'nextElementSibling', ArrowUp: 'previousElementSibling' }[e.key]; if (d) { e.preventDefault(); (document.activeElement[d] || q).focus(); } });
-addEventListener('keydown', e => { if (e.target.closest?.('input')) return; if (game && e.altKey && e.key === 'ArrowLeft') { e.preventDefault(); return back(); } if (e.key === '/') { e.preventDefault(); document.body.classList.add('contents'); q.focus(); } else if (e.key === 'Escape') tell({ type: 'close' }); });
+addEventListener('keydown', e => { if (e.target.closest?.('input') && e.key !== 'Escape' && !(e.altKey && e.key === 'ArrowLeft')) return; if (game && e.altKey && e.key === 'ArrowLeft') { e.preventDefault(); return back(); } if (e.key === '/') { e.preventDefault(); document.body.classList.add('contents'); q.focus(); } else if (e.key === 'Escape') tell({ type: 'close' }); });
 
 /* ---- what the game may ask ---- */
 window.tapeout = { receive(text) { const m = typeof text === 'string' ? JSON.parse(text) : text;
   if (m.type === 'go') go(new URL(m.page, root)); else if (m.type === 'back') back(); else if (m.type === 'search') { document.body.classList.add('contents'); q.value = m.text || ''; hits(); q.focus(); }
-  else if (m.type === 'settings') { if (m.still !== undefined) set.still = m.still || calm.matches; if (LOOKS[m.look]) set.look = m.look; if (m.scale) document.documentElement.style.zoom = m.scale; if (m.read) { seen = new Set(m.read); dots(); } } } };
+  else if (m.type === 'settings') { if (m.still !== undefined) { set.requested = m.still; set.still = m.still || calm.matches; if (set.still) document.getAnimations().forEach(a => a.finish()); } if (LOOKS[m.look]) set.look = m.look; if (m.scale) document.documentElement.style.zoom = m.scale; if (m.read) { seen = new Set(m.read); seen.add(here); dots(); } } } };
 addEventListener('message', e => { if (framed && e.source === parent && e.data?.tapeout) tapeout.receive(e.data.tapeout); });
 
 const start = pages.find(a => location.hash === '#' + slug(a.dataset.url)); Promise.all(['700 14px "JetBrains Mono"', '16px "Permanent Marker"', '600 16px Jost'].map(f => document.fonts.load(f).catch(() => 0))).then(() => { requestAnimationFrame(loop); });

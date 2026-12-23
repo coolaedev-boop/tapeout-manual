@@ -33,11 +33,11 @@ Names only reach across one level. A tunnel inside a chip does not touch one out
 
 ## Wireless
 
-Sends a bit through the air on a channel number. Every antenna on the same channel gets it.
+Sends a bit through the air on a channel. Every strip of **Wireless** tape on the same channel gets it. Pick the channel in Inspect, from 1 to 8, or give it a name.
 
-:::board wireless 220 | No tape between the antennas.
+:::board wireless 220 | No tape between the two strips.
 
-It differs from a tunnel in two ways. Several antennas may send at once, and the channel is 1 if **any** of them sends 1. And when nobody sends, it reads 0, not Z.
+It differs from a tunnel in two ways. Several strips may send at once, and the channel is 1 if **any** of them sends 1. And when nobody sends, it reads 0, not Z.
 
 !!! tip "Which one?"
     Use a tunnel for a named signal such as `Reset`. Use wireless when many parts may raise the same flag. Use a shared bus when parts take turns sending data.
