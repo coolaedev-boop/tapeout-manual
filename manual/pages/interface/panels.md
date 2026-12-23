@@ -25,7 +25,7 @@ With tape on, a panel stays until you close it. Without tape, it closes when you
 | **Map** | The whole board, and the places you saved. Click to go there |
 | **Parts** | Every tape, gate, chip and device you can place |
 | **Signals** | Values over time, drawn as pen lines on chart paper |
-| **Console** | What your computer prints, with a place to type. **Event log** shows stops, memory writes and device events |
+| **Console** | The screen of a computer and everything it stores. Click the screen and type. **Event log** shows stops, memory writes and device events. Click a line to go back to it |
 | **Inspect** | Whatever you selected, and what you can do to it. With nothing selected, the board itself |
 | **Memory** | Every word in every ROM, RAM, register file and screen. [More about it](../parts/memory.md#see-and-change-what-is-inside) |
 | **Code** | The program editor |

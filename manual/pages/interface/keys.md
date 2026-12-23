@@ -104,6 +104,7 @@ Moving the mouse puts the pointer away.
 | <kbd>Shift</kbd> <kbd>F10</kbd> | Step back |
 | <kbd>Ctrl</kbd> <kbd>F10</kbd> | Run to the cursor |
 | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>W</kbd> | Light up the wires this line uses |
+| <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>M</kbd> | Show the word this line became, in Memory |
 | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>D</kbd> | Move Code to its own window, or back |
 | <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>P</kbd> | Every command |
 

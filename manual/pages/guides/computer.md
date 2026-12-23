@@ -26,7 +26,7 @@ Test each step before the next one. Zone 4 of the campaign leads you through the
 
 ## Watch one instruction
 
-On a board with a processor, the tape deck has **Step by**: Tick, Clock or Instruction. Choose **Instruction** and press **Step**. Inspect shows the instruction, which stage it is in and what it changed. Rewind works the same way, one instruction back.
+On a board with a processor, the tape deck has **Step by**: Tick, Clock or Instruction. Choose **Instruction** and press **Step**. With nothing selected, Inspect shows the program counter, the registers and the instruction it is at. **Why?** shows where the program counter came from, **Open Code** goes to the line, and **Transistors** checks every gate of the computer against its transistors.
 
 ## Talk to the outside
 

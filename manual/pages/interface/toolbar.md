@@ -41,7 +41,7 @@ One extra group appears when it is useful, and leaves again:
 | --- | --- |
 | You select a memory | **Edit**, **Load file**, **Save file** |
 | You select a screen | **Bigger**, **Edit** |
-| The board is a computer | **Boot**, **Save disk**, and **Bigger** if it has a screen |
+| The board is a computer | **Boot**, **Save disk**, **Type into it**, and **Bigger** if it has a screen |
 | The board came from Virtual Circuit Board | **Original**, **Tape** |
 
 ## In the other modes

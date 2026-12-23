@@ -14,13 +14,15 @@ Every wire that crossed the edge of your selection becomes a pin. Name the wires
 
 ## Go inside
 
-Double-click a chip. The path at the top of the window grows by one name, and you see that chip's circuit with the live values it has **in that place**. Two copies of the same chip can show different values. Press <kbd>Esc</kbd> to come back out.
+Double-click a chip, or select it and choose **Go inside**. The board opens up out of it, the path at the top of the window grows by one name, and you see that chip's circuit with the live values it has **in that place**. Two copies of the same chip can show different values. Press <kbd>Esc</kbd> to come back out.
+
+Inside a chip you can also choose **See transistors**. It opens the gate you picked, or the first one that has a transistor drawing.
 
 ## One design, many copies
 
 All copies of a chip share one design. Change it once and every copy changes. The Browser shows how many there are, such as `shared ×4`.
 
-To change only one, select it and choose **Own copy** in Inspect. It gets a design of its own.
+To change only one, go inside it and choose **Make this copy unique** at the top of the board. It gets a design of its own.
 
 ## Good habits
 

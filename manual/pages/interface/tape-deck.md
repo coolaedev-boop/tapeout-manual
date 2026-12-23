@@ -16,7 +16,7 @@ The tape deck along the bottom runs the board's clock. It also remembers what ha
 
 ## Step by
 
-On a board with a processor you can choose how far **Step** and **Back** go: one **Tick**, one **Clock** or one whole **Instruction**. Inspect then says which instruction it is and what it is doing.
+On a board with a processor you can choose how far **Step** and **+10** go: one **Tick**, one **Clock** or one whole **Instruction**. Inspect says which instruction it is at and what that one does. **Back** always goes one tick back.
 
 ## Speed
 

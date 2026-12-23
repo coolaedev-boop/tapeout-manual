@@ -17,8 +17,8 @@ These are in **Projects → Examples**:
 
 1. Place the device from **Parts → Devices**.
 2. Select it on the board, or under **Plugged in** in the Browser. Its settings are in Inspect.
-3. Choose **Simulated** to begin with. Everything works with no hardware.
-4. To use the real thing, choose **Connect** and pick your device from the list.
+3. Try it without hardware first: **Connect simulated device** for Bluetooth, **Simulated headphones** for sound, **Test offline** for the web.
+4. To use the real thing, choose **Find real devices** or **Find audio outputs** and pick yours from the list. A web address needs **Allow one read**.
 
 Search runs only when you press the button, and it shows only devices that fit.
 

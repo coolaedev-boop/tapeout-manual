@@ -44,6 +44,8 @@ Flip-flops hold 0 when a board starts. **Reset** on the tape deck takes every re
 
 In a real chip, two gates that feed each other can hold a bit. This is a latch, and it is how the insides of a flip-flop work.
 
+To see that, select a flip-flop and choose **Inside**. You get its ten gates and the four phases of one tick, and each gate opens into its transistors.
+
 Tapeout does not run a loop of gates. It says **That makes a feedback loop. Add a flip-flop first.** With a flip-flop in the loop, the same idea works:
 
 :::board bit 260 | Turn **Set** on, wait for a tick and turn it off. The lamp stays on until you use **Rst**.
