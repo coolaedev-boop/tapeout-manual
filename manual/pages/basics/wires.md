@@ -25,7 +25,7 @@ A bus is a wide strip that carries several bits. Set the width before you place 
 :::board bus 210 | Eight sliders, one ribbon, two digits. **Click the sliders** to change the number.
 
 - Bit 0 is the smallest. It sits along the bright edge of the ribbon.
-- A strip joins two pins only when their widths match.
+- A strip and a pin should have the same width. When they do not, a small card offers to fix it.
 - Shift-click a pin to copy its width for the next part.
 
 To get single bits out of a bus, or to put bits together, use [Split](../parts/buses.md#split) and [Merge](../parts/buses.md#merge).

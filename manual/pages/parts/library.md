@@ -2,11 +2,11 @@
 
 These are common chips in any size you ask for. They are ordinary circuits. You can open them, study them and change them.
 
-Pick one from **Parts → Library**. Set its width in the toolbar while it is in your hand, then click the board. You can change the width later in Inspect.
+Pick one from **Parts → Logic chips**. Set its width in the toolbar while it is in your hand, then click the board. The same number is in Inspect afterward, and the wires stay on when you change it. It goes away once you change the inside of the chip.
 
 ## Adder
 
-Adds two numbers. The carry passes from each bit to the next, which is simple but gets slower as it gets wider.
+Adds two numbers. In **Ripple adder** the carry passes from each bit to the next, which is simple but gets slower as it gets wider. **Adder** looks ahead in groups of four bits and stays fast.
 
 :::board adder 420 | A four-bit adder, drawn in full.
 
@@ -36,15 +36,11 @@ Several separate RAMs behind one set of pins. **Sel** chooses which one you read
 
 ## Bus adapter
 
-Joins buses of different widths. When you join two that do not match, Tapeout offers one at the end of the wire. Tapeout never changes a width without asking, so this part makes it plain which bits are kept. Going wider, it fills the new bits with 0, or copies the sign so that a negative number stays negative. **Offset** starts from a higher bit.
+Joins buses of different widths. It is not in the tray. When a strip ends on a pin of another width, a small card opens there with what you can do: make the tape wider, or put an adapter in between. Going wider, it fills the new bits with 0, or keeps the sign so that a negative number stays negative. Going narrower, it takes the low bits or the high bits. If you leave it for later, **Match widths** in Inspect does the same.
 
 ## Repeat
 
-Takes one of **your** chips and makes a row of them. Use [Stamp](../guides/scale.md#make-many-at-once), and choose for each pin what happens:
-
-- **Its own.** Each copy gets one bit of a bus.
-- **Shared.** Every copy gets the same signal.
-- **Chain.** Each copy passes it to the next, as an adder does with its carry.
+Takes one of **your** chips and makes a row of them. Use [Stamp](../guides/scale.md#make-many-at-once), and choose what happens to the wires. **Shared** gives each copy its own bit of a bus. **In a chain** passes a signal from one copy to the next, as an adder does with its carry.
 
 This is the quickest way from a one-bit chip to a 32-bit one.
 

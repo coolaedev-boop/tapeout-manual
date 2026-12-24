@@ -10,14 +10,14 @@ Everything you can place, by the section it has in the **Parts** tray. **Favorit
 | **Buses** | Net tunnel, Shared bus | [Buses and tunnels](buses.md) |
 | **Gates** | AND, OR, XOR, NAND, NOR, XNOR, NOT, BUF, TRI, REG and Build cell | [Gates](gates.md) |
 | **Controls** | Switch, Output, Push button, Number, Battery, DIP switch and Bus display | [Switches and lamps](io.md) |
-| **Boxes** | Width, Split, Merge and MUX | [Buses and tunnels](buses.md) |
-| **Memory** | Register file, RAM, ROM and custom sizes | [Memory](memory.md) |
-| **Displays** | 7-segment, 8 × 8 matrix, text screen, framebuffer | [Displays](displays.md) |
+| **Boxes** | Split, Merge and MUX | [Buses and tunnels](buses.md) |
+| **Memory** | RAM and ROM of any size, register file | [Memory](memory.md) |
+| **Displays** | 7-segment, 8 × 8 matrix, text screen, screens of any size | [Displays](displays.md) |
 | **Devices** | Keyboard, timer, network, Bluetooth, sound and more | [Devices](devices.md) |
 | **Blueprints** | Adders, counter, memory, toggle, clock divider and random generator | [Chips inside chips](../basics/chips.md) |
 | **Labels** | Section Note | [Section note](displays.md#section-note) |
-| **Chip library** | Adder, ALU, RAM bank, bus adapter, rows of one chip | [Ready-made chips](library.md) |
-| **My chips** | Everything you made | [Chips inside chips](../basics/chips.md) |
+| **Logic chips** | Register, adders, ALU, RAM bank and wide gates, in any width | [Ready-made chips](library.md) |
+| **My chips** | Everything you made or kept | [Chips inside chips](../basics/chips.md) |
 
 ## Other modes
 

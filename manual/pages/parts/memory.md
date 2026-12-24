@@ -31,7 +31,7 @@ Many numbers, each with an address. Reading is immediate. Writing happens at the
 | --- | --- |
 | 256 × 8 | 256 bytes |
 | 256 × 16 | 256 words of 16 bits |
-| Custom | 1 to 24 address bits, 1 to 64 data bits, up to eight read ports |
+| Any size | 2 to 16 million words of 1 to 64 bits, up to eight read ports. Click the number in your hand |
 
 One address bit more means twice the memory: 8 bits reach 256 words and 16 bits reach 65,536.
 

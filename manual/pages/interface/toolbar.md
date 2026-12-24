@@ -20,18 +20,18 @@ In Silicon, **Lay tape** becomes **Wire**, because transistors are joined with p
 | **History** | Undo, Redo |
 | **Tools** | Select, Lay tape, Probe, Cut |
 | **In your hand** | The part you are about to place, with its color, width and direction |
-| **Make** | **Make chip** packs the selection. **Duplicate** copies it. **Stamp** makes rows of copies |
+| **Make** | **Make chip** packs the selection. **Duplicate** copies it. **Stamp** makes rows of [copies](../guides/scale.md#make-many-at-once) |
 | **Arrange** | Rotate, Mirror, Tidy up, Align, Copy, Paste, Delete |
 | **Find** | **Quick place** finds any part by name |
 | **View** | Values, Map, pale or dark board, zoom |
 
 ### In your hand
 
-Set the color and width **before** you place something and it arrives ready. Shift-click a pin on the board to copy its width.
+Set the color and width **before** you place something and it arrives ready. Click the number to type one, or to see the other sizes the part has. Shift-click a pin on the board to copy its width.
 
 ### The strip at the right end
 
-When there is one main thing to do next, it is a strip of tape at the right end: **Verify** in a level, **Grade challenge** in a challenge, **Exit debug**, or **Tape it out**. The sandbox has none.
+When there is one main thing to do next, it is a strip of tape at the right end: **Verify** in a level, **Grade** in a challenge, **Exit debug**, or **Tape it out**. The sandbox has none.
 
 ## Groups that come and go
 

@@ -50,7 +50,7 @@ A chain that is too slow for its clock. Fix it, then **Grade** it.
 
 ## Engineering challenges
 
-Six larger exercises. The limits are strips on the left, and a strip turns red when you go over. Improve the design and press **Grade**. Then explain what was holding it back, and the same idea is tested on a new problem.
+Six larger exercises, under **Campaign → Challenges**. Each opens as a board that works but is too slow or too large. The limits are strips on the left, and a strip turns red when you go over. Improve the design and press **Grade**. Then say what was holding it back, and press **Grade** again for a second test with new numbers. Your board is saved each time you grade it.
 
 ## Games and tools to explore
 
