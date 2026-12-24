@@ -17,7 +17,7 @@ A small board with a ROM, a RAM and a register file, each with switches on its p
 
 ## How a lab works
 
-The steps are on the left, where a level has its lesson. Each step ticks itself off when you have done it. Nothing else changes: it is an ordinary board, so you can take it apart.
+The steps are on the left, where a level has its lesson. Each step ticks itself off when you have done it. The Teaching CPU, the dual-core, the Pixel-4 GPU and the MAC-4 have steps too. Nothing else changes: it is an ordinary board, so you can take it apart.
 
 ## Silicon labs
 

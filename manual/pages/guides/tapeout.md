@@ -26,9 +26,30 @@ An era fills in everything below, and you can change each one.
 
 **Logical** turns all of this off again.
 
-## Four budgets
+## Your budgets
 
-The strip in the Budget panel shows area, pins, speed and power. Each turns red when you go over.
+Each limit is a strip of tape on the right. It turns red when you go over, and the button under it is a quick way to fix it. Click a strip to see on the board where that number comes from.
+
+| Strip | On the board |
+| --- | --- |
+| **Area** | The parts that take the most room |
+| **Pins** | The switches and lamps that become pins |
+| **Fmax** | The slowest path, in gold |
+| **Power** | Who uses the most power |
+| **Hotspot** | How hot each block gets |
+
+## Find what to fix
+
+The buttons under **Show on the board** color the whole board. Blue is cold and red is the worst.
+
+![The heat map of a board. One counter runs hot and the other one is asleep](../img/heat.png)
+
+1. Pick a view, such as **Heat**. The labels sit on the worst parts.
+2. The panel on the right lists the same parts in order. Click one to go to it.
+3. Choose **Look inside** to open the worst one. The colors work in there too, so you can go down until you find the gate that costs you.
+4. **Back out** goes up again.
+
+Heat comes from real switching, so play or step the circuit first. **Reset meter** starts counting again. Only a whole block has a temperature. Inside a block the colors show who uses the power.
 
 ## Too slow?
 
@@ -42,19 +63,19 @@ Three ways to fix it:
 2. **Cut the path.** Put a register in the middle. This is called pipelining. The answer comes a tick later but the clock can run much faster.
 3. **Shorten the path.** Use a quicker adder, or a smaller process.
 
-**Slow path** draws it on the board. The labs **Overclocking** and **Pipelining** show the same circuit before and after.
+**Slow path** draws it on the board in gold, with the time each part takes. **Hold checks** shows the opposite: signals that arrive too soon. Sign-off adds small delay buffers for those. The labs **Overclocking** and **Pipelining** show the same circuit before and after.
 
 ## Too hot?
 
-Only signals that change use much power. Give idle registers a clock that stops when they have nothing to do. The lab **Clock gating** shows how much that saves.
+**Heat** colors the parts that switch most. Only signals that change use much power. Give idle registers a clock that stops when they have nothing to do. The lab **Clock gating** shows how much that saves.
 
 ## Two clocks
 
-If one part runs on a different clock, signals between them can arrive at a bad moment. Pass each through **two registers in a row** on the receiving side. Sign-off lists every crossing that lacks this.
+If one part runs on a different clock, signals between them can arrive at a bad moment. Pass each through **two registers in a row** on the receiving side. **Clock areas** gives each clock its own color, and marks a crossing that is not safe. Sign-off lists every one of them.
 
 ## Sign off
 
-**Run Sign-Off** checks everything together:
+**Run Sign-Off** fills in a sheet and stamps each check. **Show me** next to a failed check takes you to the problem on the board.
 
 | Check | Passes when |
 | --- | --- |
