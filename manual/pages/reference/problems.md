@@ -7,7 +7,7 @@
 | A lamp is hatched | Its signal is X | Select it and choose **Why X?** |
 | A lamp is a dashed ring | Nothing is driving it | Look for a missing strip, or a TRI that is off |
 | **Bus clash** | Two outputs disagree on one wire | Turn on only one TRI at a time |
-| **Short circuit** | A transistor board joins supply to ground | Follow the red path |
+| **VDD is shorted to GND** | A transistor board joins the supply to ground | The line names the transistors. Follow the red path |
 | **That makes a feedback loop** | Gates feed back into themselves | Put a **REG** in the loop |
 | Tape will not connect | The widths are different | Use a [bus adapter](../parts/library.md#bus-adapter), Split or Merge |
 | The clock keys are grey | Nothing on this board uses a clock | Nothing is wrong |

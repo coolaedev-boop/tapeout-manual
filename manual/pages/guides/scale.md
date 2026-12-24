@@ -60,4 +60,4 @@ Select some parts and choose **Copy as TAPE+** in the project menu. You get a pi
 
 ## See what is slow
 
-Open **Telemetry** for the speed of the board. **Profile** goes deeper and shows which chips take the most work and which chain of gates is longest. A board that uses its clock well runs much faster than one with long loops of gates.
+Open **Telemetry** for the speed of the board. For more, turn on **Developer tools** in **Options → Advanced** and press <kbd>F7</kbd>. It shows which chips take the most work and which chain of gates is longest. A board that uses its clock well runs much faster than one with long loops of gates.

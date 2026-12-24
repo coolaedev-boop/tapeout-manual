@@ -16,7 +16,7 @@ Your file is never changed.
 
 Before you turn it into tape, Inspect has a switch called **Keep VCB's exact timing**. Off is faster. On, every tick is the same as in the original, which some boards need. Names you give to parts are remembered for that file.
 
-If the board's program is kept as a listing, open it in [Code](code.md) and choose **Assemble and load**. You can also press **Use its program** in Inspect. A saved memory goes in with [**Load file**](../parts/memory.md#files).
+If the board's program is kept as a listing, press **Use its program** in Inspect. Once the board is in tape, you can also change the listing in [Code](code.md). A saved memory goes in with [**Load file**](../parts/memory.md#files).
 
 ## From Verilog
 

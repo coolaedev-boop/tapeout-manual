@@ -33,7 +33,7 @@ Some devices have a number, such as the time of a timer. Set it with **−** and
 
 **VMem** is a memory that works the way it does in Virtual Circuit Board. Its address and data are changed by toggling, one bit at a time. Use it when you bring a board over or want to follow a design made for that game. For anything new, a [RAM](memory.md#ram) is simpler.
 
-To keep something after you close the game, open **Memory → What it starts with** and choose **Start with what’s in it now**. The contents are then saved in the board.
+To keep something after you close the game, open **Memory → What it starts with** and choose **Start with this**. The contents are then saved in the board.
 
 ## Network
 

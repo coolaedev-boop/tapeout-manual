@@ -37,7 +37,7 @@ Verify tries all four states on every input, not only 0 and 1. If it matches a k
 
 | You see | It means | Fix |
 | --- | --- | --- |
-| **Short**, and a red path | The supply is joined straight to ground | Two switches are on at once. Look for a PMOS where an NMOS belongs |
+| **VDD is shorted to GND**, and a red path | The supply is joined straight to ground | Two switches are on at once. Look for a PMOS where an NMOS belongs |
 | **Z** on the output | Neither path is joined | A wire is missing, or both switches are off together |
 
 Silicon mode is about switches. It does not model voltage curves or analog effects.

@@ -89,8 +89,8 @@ Moving the mouse puts the pointer away.
 | <kbd>F4</kbd> | Code |
 | <kbd>F5</kbd> | Transistors inside the selected gate |
 | <kbd>F6</kbd> | The stats line |
-| <kbd>F7</kbd> | Profiler |
 | <kbd>F11</kbd> | Full screen |
+| <kbd>F7</kbd>, <kbd>F12</kbd> | The profiler and the developer overlay. First turn on **Developer tools** in **Options → Advanced** |
 
 ## In the Code editor
 

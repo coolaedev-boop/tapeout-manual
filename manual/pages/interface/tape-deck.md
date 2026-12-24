@@ -31,7 +31,7 @@ If something is wrong, the line above the tape turns red and says what:
 | It says | Means |
 | --- | --- |
 | **Bus clash** | Two parts are driving the same wire with different values |
-| **Short circuit** | A transistor board joins the supply straight to ground |
+| **Short** | A transistor board joins the supply straight to ground |
 
 ## Rewind
 

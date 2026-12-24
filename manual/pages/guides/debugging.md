@@ -24,7 +24,7 @@ Or let the board stop by itself. Press <kbd>F3</kbd>, select a signal in the **D
 | Becomes X or Z | The first sign of trouble |
 | Clashes | Two parts that drive one wire to different values |
 
-The probe on that wire turns coral, and a flag shows when the clock stopped there. To wait for a whole number, such as one address, lay a **Breakpoint probe** from **Devices** on the bus.
+The probe on that wire turns coral, and a flag shows when the clock stopped there. **Keep it on the board** saves the stop with the board, so it is still there tomorrow. **Breakpoint** in **Parts → Devices** does the same for the part you selected, when its signal goes on.
 
 ## Debug mode
 

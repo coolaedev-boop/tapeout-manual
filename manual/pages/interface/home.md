@@ -14,9 +14,9 @@ Continue your last board, carry on with the campaign, or start something new. Th
 | --- | --- |
 | **My projects** | Your boards. Each card shows the real board |
 | **My chips** | Every chip you packed, as a blueprint ready to place. Chips you taped out are below them |
-| **Examples** | Small finished boards to take apart |
+| **Examples** | Finished boards to take apart, from a half adder to a game |
 | **Labs** | Guided boards about speed, power, memory and graphics |
-| **Computers** | Complete processors and games |
+| **Computers** | Complete processors |
 | **Imports** | Boards converted from other tools |
 
 Open the **…** menu on a saved project to rename it, duplicate it or show it in its folder.

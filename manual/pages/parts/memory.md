@@ -60,7 +60,7 @@ A memory part is a strip of tape on a card, and you can change it at any time, e
 - Green is being read. Amber was just written.
 - The search field takes an address, a name or a value. Put text in quotes to find letters.
 
-A ROM keeps what you punch, and **Undo** takes it back. A RAM changes for now, and rewinding takes it back. To make a RAM start with what it holds, open **What it starts with** and choose **Start with what’s in it now**.
+A ROM keeps what you punch, and **Undo** takes it back. A RAM changes for now, and rewinding takes it back. To make a RAM start with what it holds, open **What it starts with** and choose **Start with this**.
 
 ### Files
 
